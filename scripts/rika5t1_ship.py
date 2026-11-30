@@ -47,9 +47,19 @@ SETS = {
                        "> 印刷ラベルは「レベルN-大問番号」（大問番号はレベルごとに1から）。"),
     "fuku": dict(W=os.path.join(BASE, "docs", "_genbo", "rika5_fuku2433"), course="rika", idp="hd_5r_f%d_",
                  head=r"^### 【(HG-\d+)】小5理科 No\.(\d+) (大問\d+)",
-                 section="# 🧪 小5 理科 復習テスト No.24〜33 ★2026-11-24 原簿化（HG-10501〜）",
+                 section="# 🧪 小5 理科 復習テスト No.24〜33 ★2026-11-24 原簿化（HG-10501〜）", freddy="app_g5r_fuku2433.json",
                  note="結合した本 `_結合/小5/小5_理科_復習テスト_実力〜No.33.pdf` の p77〜126 から G1 が原本を見て起こした（OCRなし）。"
                       "作問は `docs/_genbo/rika5_fuku2433/sakumon/`、アプリは `rika`（じゅくナビ理科の復習テスト）。"),
+    # ★2026-11-30 理科の復習テスト 実力・No.1〜23 の作り直し（実力＝No.0）。アプリの rika の 0〜23 回を丸ごと置きかえる
+    #   模範解答があるのは No.22・23（と No.11・20 の解説ページ）だけ。ほかは本人許可で「自作の答え」＝原簿に明記
+    "fuku0123": dict(W=os.path.join(BASE, "docs", "_genbo", "rika5_fuku0123"), course="rika", idp="hd_5r_f%d_",
+                     head=r"^### 【(HG-\d+)】小5理科 No\.(\d+) (大問\d+)",
+                     section="# 🧪 小5 理科 復習テスト 実力・No.1〜23 ★2026-11-30 作り直し（HG-12001〜）",
+                     freddy="app_g5r_fuku0123.json", date="2026-11-30",
+                     note="結合した本 `_結合/小5/小5_理科_復習テスト_実力〜No.33.pdf` の p1〜76 から G1 が原本を見て起こした（OCRなし）。"
+                          "**模範解答があるのは No.22・23（No.11・20 は解説の2枚目だけ）。ほかの答え・解法は自作**（本人の許可・2026-11-30）＝「答え（自作・模範解答なし）」と書いてある。"
+                          "No.0＝実力（小4の総復習）。昔の良問だけの記録（HG-0752 など）はそのまま残すが、アプリはこの記録で置きかえた。"
+                          "作問は `docs/_genbo/rika5_fuku0123/sakumon/`、アプリは `rika`（じゅくナビ理科の復習テスト）。"),
 }
 _SET = sys.argv[sys.argv.index("--set") + 1] if "--set" in sys.argv else "text"
 CFG = SETS[_SET]
@@ -151,7 +161,7 @@ def genbo(write):
     if SECTION in t:
         i = t.index(SECTION); j = t.find("\n# ", i + 1); j = len(t) if j < 0 else j + 1
         t = t[:i] + t[j:]
-    body = (SECTION + "\n\n> 2026-11-24 " + CFG["note"] + "\n\n" + "\n".join(recs) + "\n")
+    body = (SECTION + "\n\n> " + CFG.get("date", "2026-11-24") + " " + CFG["note"] + "\n\n" + "\n".join(recs) + "\n")
     t = t.rstrip("\n") + "\n\n" + body
     if write:
         shutil.copy(GENBO, GENBO + ".bak-rika5t1")
@@ -180,5 +190,4 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "check"
     wr = "--write" in sys.argv
     if cmd == "check": sys.exit(0 if check() else 1)
-    if cmd == "freddy" and _SET == "fuku": sys.exit("フレディ用は宿題テキストだけ")
     {"app": app, "genbo": genbo, "freddy": freddy}[cmd](wr)
