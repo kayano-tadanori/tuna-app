@@ -128,6 +128,8 @@ def app(write):
                     for i, e in enumerate(item["steps"]):
                         m = HEAD.match(e["question"]); ek = ordkey(m.group(1)) if m else None
                         if nk and ek and ek[0] == nk[0] and ek[1] > nk[1]: pos = i; break
+                    else:
+                        if nk and nk[1] == 0: pos = 0   # 番号の無い大問に (1)・① を足すときは先頭（2026-11-30 最レ No.13 で末尾に入った）
                     item["steps"].insert(pos, y)
                 log.append(f"{x['hg']} {x['app_id']} に小問{len(ys)}を足した")
             else:
@@ -178,7 +180,8 @@ def freddy(write):
     for k, sk in load():
         for x in sk:
             st = [{"sub": s.get("sub"), "question": s["question"], "answer": s["answer"], "choices": s.get("choices"),
-                   "meaning": s["meaning"], "why_not_oton": s.get("reason")} for s in x["steps"] if not s.get("publish")]
+                   "meaning": s["meaning"], "why_not_oton": s.get("reason"), "in_app": bool(s.get("publish"))} for s in x["steps"]]
+            # in_app true の小問はアプリから取る（build_sakumon_sansu は印刷の番号 sub を写すのにだけ使う）
             out.setdefault(tid[x["hg"]], []).append({"hg": x["hg"], "title": x.get("title"), "category": x.get("category"),
                                                     "star": x.get("star"), "intro": x.get("intro", ""), "steps": st})
     for t, rows in out.items():
