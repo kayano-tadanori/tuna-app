@@ -39,7 +39,7 @@ const QUESTION_COUNTS = {
 //   ⚠ scripts/sync_question_counts.js が実データから数えて書き戻す。**手で直さない。**
 const EXTRA_COUNTS = {
   kokugo: { chain: 30, daimon: 350 },
-  sansu:  { chain: 594, gachi: 150, daimon: 16095 },
+  sansu:  { chain: 594, gachi: 150, daimon: 16396 },
   rika:   { chain: 283, gachi: 36, daimon: 5762 },
   shakai: { chain: 27 },
 };
