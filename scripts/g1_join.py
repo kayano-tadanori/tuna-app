@@ -284,6 +284,10 @@ def build_daimon(doc, it, g3, problems, notes, rows=None):
         if f[u"state"] != u"ok" or f[u"where"] != u"mondai" or not f.get(u"_svg"):
             continue
         figs_by_scope.setdefault(f[u"scope"], []).append(f)
+        # ★「（2）のア～ウから選び」のように、ほかの小問の図を使う小問がある（2026-12-10・春期講習理科 No.2 講義Ⅰ 大問4(3)）。
+        #   G1 が図に `also: ["q3"]` を書いたら、その小問にも同じ図を付ける
+        for q in f.get(u"also") or []:
+            figs_by_scope.setdefault(q, []).append(f)
 
     item_figs = figs_by_scope.get(u"item", [])
     if len(item_figs) > 1:
@@ -455,9 +459,15 @@ def build_daimon(doc, it, g3, problems, notes, rows=None):
         fig_qid = qid or slot.get(u"qid")
         qfigs = figs_by_scope.get(fig_qid or u"", [])
         if len(qfigs) > 1:
-            problems.append(u"%s step%d: 小問の図が%d枚あり、アプリの形に入りきらない"
-                            % (hg, i, len(qfigs)))
-            return None
+            # ★小問に図が2枚以上（花の図＋おしべ・めしべの図、2026-12-10・春期講習理科 No.1 大問2(2)）は、
+            #   大問の図と同じく縦に積んで1枚にする。寸法が読めないときだけ止める
+            one = stack_svgs([f[u"_svg"] for f in sorted(qfigs, key=lambda f: f.get(u"order") or 0)])
+            if not one:
+                problems.append(u"%s step%d: 小問の図が%d枚あり、1枚にできない（viewBox が読めない）"
+                                % (hg, i, len(qfigs)))
+                return None
+            notes.append(u"%s step%d: 小問の図%d枚を縦に並べて1枚にした" % (hg, i, len(qfigs)))
+            qfigs = [dict(qfigs[0], _svg=one)]
         if qfigs:
             s[u"svg"] = qfigs[0][u"_svg"]
             # ★アプリは `step.svg || chain.svg`＝小問の図があると**大問の図が出ない**。

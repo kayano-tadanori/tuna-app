@@ -25,8 +25,8 @@ const QUESTION_COUNTS = {
             //   kanji_yomi(ky001…)・rika:kitai(kt001…)と同じ"ky"/"kt"だったせいで、
             //   その2カテゴリの達成率に誤って積み上がっていた（2026-08-02に発覚・修正）
             tantei: 123, youyaku: 128 },                                                     // 6,955
-  sansu:  { bakuhatsu: 160, keisan: 1801, bun: 834, zu: 1191, kisoku: 1112, tokusan: 672, baai: 646, kazu: 840,
-            wariai: 667, hayasa: 302, rittai: 471 },                                         // 8,696（2026-07-31 比例・反比例40問）
+  sansu:  { bakuhatsu: 160, keisan: 1992, bun: 849, zu: 1191, kisoku: 1179, tokusan: 707, baai: 646, kazu: 919,
+            wariai: 847, hayasa: 302, rittai: 471 },                                         // 9,263（2026-07-31 比例・反比例40問）
   rika:   { shokubutsu: 997, doubutsu: 1024, jintai: 250, sora: 786, tenki: 496, mono: 882, kitai: 298,
             daichi: 490, suiyoueki: 515, denki: 518, chikara: 596, hikari_oto: 314 },        // 7,166（2026-07-28 小4理科の全42回を30問以上に）
   shakai: { kokudo: 640, sangyo: 649, rekishi: 640, komin: 645 },                            // 2,574

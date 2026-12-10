@@ -64,7 +64,10 @@ def trial_order(t):
         if f.endswith(".json"):
             for it in json.load(io.open(os.path.join(wdir(t), "g1", f), encoding="utf-8"))["items"]:
                 hs.add(it["hg"])
-    return sorted(hs, key=lambda h: int(h.rsplit("-", 1)[1]))
+    def key(h):  # 4A〜4D（大問の中で[A][B]…と番号が振り直される理科の大問）も並べられるように
+        m = re.match(r"(\d+)(.*)$", h.rsplit("-", 1)[1])
+        return (int(m.group(1)), m.group(2))
+    return sorted(hs, key=key)
 
 
 def real_hg(t, trial):
@@ -93,11 +96,24 @@ def load(t):
         md = md.replace("【%s】" % tr, "【%s】" % real_hg(t, tr))
     sk = []
     for x in daimon:
-        tr = x["hg"]; n = int(tr.rsplit("-", 1)[1])
+        tr = x["hg"]; n = tr.rsplit("-", 1)[1]          # 「4」または「4A」（理科で[A][B]…と振り直す大問）
+        nl = re.sub(r"^(\d+)([A-Z])$", r"\1[\2]", n)
         steps = []
-        for s in x["steps"]:
-            m = LABEL.match(s["question"])
-            steps.append(dict(s, sub=(m.group(0).strip() if m else ""), publish=True))
+        g3s = (g3.get(tr) or {}).get("steps", [])
+        for i, s in enumerate(x["steps"]):
+            # ★前置きの一文のあとに「(3)」が来る小問がある（ns4B 4(3)）。行の頭ならどこでも番号として拾う
+            m = LABEL.match(s["question"]) or next((LABEL.match(ln) for ln in s["question"].split("\n") if LABEL.match(ln)), None)
+            s = dict(s, sub=(m.group(0).strip() if m else ""), publish=True)
+            # ★理科：答えが全角の数字や「２（枚）」（単位がかっこ書き）だと take_unit で取り出せない（夏期講習理科 No.1 大問1(3)）。
+            #   選択肢の無い小問だけ、半角にしてかっこ書きの単位を外す（原簿は印刷どおり）
+            if not s.get("choices"):
+                a = str(s["answer"]).translate(str.maketrans("０１２３４５６７８９．／：", "0123456789./:")).strip()
+                a = re.sub(r"^([\d./:]+)\s*[（(][^）)]*[）)]$", r"\1", a)
+                if a != s["answer"] and NUMPAD.match(a): s["answer"] = a
+            # ★理科の記号選び：G1 の答えは記号（ア）、choices は選択肢の文。g3 の answer（正解の文）にそろえる
+            if s.get("choices") and s["answer"] not in s["choices"] and i < len(g3s) and g3s[i].get("answer") in s["choices"]:
+                s["answer"] = g3s[i]["answer"]
+            steps.append(s)
         for e in (g3.get(tr) or {}).get("exclusions", []):
             sl = slots[tr][e["aid"]]
             ans = sl["text"]
@@ -107,7 +123,7 @@ def load(t):
             q = qtext.get(tr, {}).get(sl.get("qid")) or e.get("label") or ""
             steps.append({"sub": e.get("label") or "", "question": q, "answer": ans,
                           "choices": None, "meaning": "", "publish": False, "reason": e["reason"]})
-        sk.append(dict(x, id="%s_%d" % (t["id"].lower(), n), hg=real_hg(t, tr), label="大問%d" % n, steps=steps,
+        sk.append(dict(x, id="%s_%s" % (t["id"].lower(), n.lower()), hg=real_hg(t, tr), label="大問%s" % nl, steps=steps,
                        kaihou=kaihou.get(tr, "")))
     return sk, md
 
@@ -272,6 +288,12 @@ def sub_no(s):
 def freddy(write):
     # ★フレディは texts ごとに作問ファイルを数える（publish_freddy：大問数＝原簿のそのテキストの本数）→ 講習×教科で1本ずつ
     files = {}
+    ov = overrides()
+    # ★監査 koushu5_ab1 2周目：問題文の直し（app_override）が通常問題にしか入らず、フレディで「8箱」と答える子が出る。
+    #   フレディにも入れたい直しは、同じキーに freddy_question（設問）／freddy_intro（"<id>|intro"）／
+    #   freddy_note（"<id>|kaihou"：印刷の解法メモへの注記）で書く。原簿は印刷どおりのまま
+    def fq(x, s):
+        return ov.get(key(x, s), {}).get("freddy_question") or s["question"]
     for t in tantou():
         sk, _ = load(t)
         fn = FREDDY_FILE[(t["kousyu"], t["subj"])]
@@ -280,9 +302,10 @@ def freddy(write):
                 "hg": x["hg"], "no": int(re.match(r"No\.(\d+)", t["lec"]).group(1)),
                 "book": t["kousyu"] + "・" + t["subj"], "lecture": t["lec"], "group": t["grp"],
                 "label": x.get("label"), "title": x["title"], "category": x["category"], "unit": x["unit"],
-                "star": x["star"], "intro": x.get("intro", ""), "kaihou_insatsu": x.get("kaihou", ""),
+                "star": x["star"], "intro": ov.get(x["id"] + "|intro", {}).get("freddy_intro") or x.get("intro", ""),
+                "kaihou_insatsu": x.get("kaihou", "") + (("\n（注）" + ov[x["id"] + "|kaihou"]["freddy_note"]) if ov.get(x["id"] + "|kaihou", {}).get("freddy_note") else ""),
                 # ★監査 koushu5_c1：G23 は答えを先に見せないよう step を並べかえる（通常問題用）。フレディは印刷の番号順に出す
-                "steps": [{"sub": s.get("sub"), "question": s["question"], "answer": s["answer"],
+                "steps": [{"sub": s.get("sub"), "question": fq(x, s), "answer": s["answer"],
                            "choices": s.get("choices"), "meaning": s.get("meaning") or "",
                            "in_oton": bool(s.get("publish")), "why_not_oton": s.get("reason")} for s in sorted(x["steps"], key=sub_no)]})
     for fn, rows in sorted(files.items()):

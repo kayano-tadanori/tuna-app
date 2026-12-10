@@ -172,6 +172,11 @@
           "pattern": "^(item|q[0-9]+|unknown)$",
           "description": "item=大問の図 / qN=その小問の図 / unknown=どこの図か確定できない。大問・小問とも複数枚を持てる。★unknown を『たぶん大問共通だろう』で item に丸めてはいけない。unknown の図がある大問は未完成"
         },
+        "also": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "^q[0-9]+$"},
+          "description": "ほかの小問もこの図を使うとき（「（2）のア～ウから選び」）、その小問の qid。アプリではその小問にも同じ図を付ける"
+        },
         "scope_reason": {
           "type": [
             "string",
