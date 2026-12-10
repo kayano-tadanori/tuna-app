@@ -113,7 +113,51 @@ def load(t):
             # ★理科の記号選び：G1 の答えは記号（ア）、choices は選択肢の文。g3 の answer（正解の文）にそろえる
             if s.get("choices") and s["answer"] not in s["choices"] and i < len(g3s) and g3s[i].get("answer") in s["choices"]:
                 s["answer"] = g3s[i]["answer"]
+            if i < len(g3s) and g3s[i].get("ref_aid") in slots.get(tr, {}):
+                sl = slots[tr][g3s[i]["ref_aid"]]
+                lab = re.sub(r"^\s*[（(]\d+[）)]\s*", "", sl.get("label") or "")
+                if g3s[i].get("ref_vid"):
+                    lab = next((v.get("label") or "" for v in sl.get("values") or [] if v.get("vid") == g3s[i]["ref_vid"]), "") or lab
+                s["_lab"] = lab
             steps.append(s)
+        # ★監査 koushu5_r1：G1 は「◎〔図2〕は…」のような途中の前置きを、そのかたまりの最初の小問の文の頭に入れる。
+        #   (3)以降が別々に出ると前置きが消えて解けない（夏期理科 No.2・No.3）。次の◎までの小問の頭に同じ前置きを付ける
+        qorder = list(qtext.get(tr, {}).keys()); lead = {}; cur = ""
+        for q in qorder:
+            t0 = qtext[tr][q]
+            if t0.lstrip().startswith("◎"):
+                ls = t0.split("\n"); cut = next((k for k, ln in enumerate(ls) if LABEL.match(ln)), len(ls))
+                cur = "\n".join(ls[:cut]).strip()
+            lead[q] = cur
+        for i, s in enumerate(steps):
+            q = g3s[i].get("ref_qid") if i < len(g3s) else None
+            if q is None and i < len(g3s) and g3s[i].get("ref_aid") in slots.get(tr, {}):
+                q = slots[tr][g3s[i]["ref_aid"]].get("qid")
+            ld = lead.get(q or "", "")
+            if ld and ld not in s["question"]:
+                s["question"] = ld + "\n" + s["question"]
+        # ★監査 koushu5_r1：①〜④・X/Y を1問ずつに分けると、どれも同じ設問文になり「どこを聞いているか」が消える
+        #   （春期理科 No.2 発展 大問1(1) ほか）。同じ文が2つ以上あるときだけ、①…の行をその番の1行にしぼるか、
+        #   しぼれなければ末尾に「（ここで答えるのは［①］）」を足す。印刷の答えの枠のラベルを使う
+        cnt = {}
+        for s in steps: cnt[s["question"]] = cnt.get(s["question"], 0) + 1
+        for s in steps:
+            lab = s.pop("_lab", "")
+            if not lab: continue
+            lines = s["question"].split("\n")
+            mark = re.compile(r"^\s*[①-⑳]")
+            # ★①②…の行が2つ以上あれば、ほかの番が外した小問でも、その番のかたまりだけにしぼる（夏期理科 No.1 大問7(5)）
+            if re.match(r"^[①-⑳]$", lab) and any(ln.strip().startswith(lab) for ln in lines) and sum(1 for ln in lines if mark.match(ln)) > 1:
+                keep, cur = [], None          # ①の行から次の②の行の前までが①のかたまり（選択肢の行もふくむ）
+                for ln in lines:
+                    if mark.match(ln): cur = ln.strip()[0]
+                    if cur is None or cur == lab: keep.append(ln)
+                s["question"] = "\n".join(keep)
+            elif cnt[s["question"]] > 1:
+                s["question"] = s["question"].rstrip() + "\n（ここで答えるのは［%s］）" % lab
+        nth = {}
+        for s in steps:
+            nth[s["sub"]] = nth.get(s["sub"], 0) + 1; s["nth"] = nth[s["sub"]]
         for e in (g3.get(tr) or {}).get("exclusions", []):
             sl = slots[tr][e["aid"]]
             ans = sl["text"]
@@ -131,6 +175,14 @@ def load(t):
 def overrides():
     p = os.path.join(W, "app_override.json")
     return json.load(io.open(p, encoding="utf-8")) if os.path.exists(p) else {}
+
+
+def okey(ov, x, s):
+    u"""override を引く。"<id>|<sub>" に、同じ sub の n 番目の step だけにかかる "<id>|<sub>#n" を重ねる
+    （同じ(2)に①②③の step があり、1つずつ問題文を直したいとき。監査 koushu5_r1）。"""
+    o = dict(ov.get(key(x, s), {}))
+    o.update(ov.get("%s#%d" % (key(x, s), s.get("nth") or 0), {}))
+    return o
 
 
 def key(x, s):
@@ -172,7 +224,7 @@ def check():
                 if ch and not NUMPAD.match(str(s["answer"]).strip()):
                     if s["answer"] not in ch or len(set(ch)) != len(ch): print("!! choices", key(x, s)); bad += 1
                 elif not NUMPAD.match(re.sub(r"[%％]$", "", str(s["answer"]).strip())): print("!! テンキー不可", key(x, s), s["answer"]); bad += 1
-                o = ov.get(key(x, s), {})
+                o = okey(ov, x, s)
                 for fld in ("question", "meaning"):
                     q = o.get(fld) or s[fld]
                     if fld == "question" and not o.get(fld): q = LABEL.sub("", q, count=1)
@@ -191,7 +243,7 @@ def tsujo_items():
             intro = clean_intro(ov.get(x["id"] + "|intro", {}).get("intro") or x.get("intro"))
             for i, s in enumerate(x["steps"]):
                 if not s.get("publish"): continue
-                o = ov.get(key(x, s), {})
+                o = okey(ov, x, s)
                 cat = o.get("category") or s.get("category") or x["category"]; fn, pf = TSUJO[subj(t)][cat]
                 unit = o.get("unit") or s.get("unit") or x["unit"]
                 q = o.get("question")
@@ -199,6 +251,7 @@ def tsujo_items():
                     q = "\n".join(LABEL.sub("", ln, count=1) for ln in s["question"].split("\n")).strip()
                     if intro: q = intro + "\n" + q
                 svg = (x["svg"] + s["svg"]) if (s.get("svg") and s.get("withMainSvg") and x.get("svg")) else (s.get("svg") or x.get("svg") or "")
+                if o.get("no_svg"): svg = ""
                 ans = s["answer"]
                 # ★「百分率で答えなさい」の答え「34%」：テンキーに%が無い → 数だけにして、問いに一言そえる
                 mp = re.fullmatch(r"(\d+(?:\.\d+)?)[%％]", str(ans).strip())
@@ -293,7 +346,7 @@ def freddy(write):
     #   フレディにも入れたい直しは、同じキーに freddy_question（設問）／freddy_intro（"<id>|intro"）／
     #   freddy_note（"<id>|kaihou"：印刷の解法メモへの注記）で書く。原簿は印刷どおりのまま
     def fq(x, s):
-        return ov.get(key(x, s), {}).get("freddy_question") or s["question"]
+        return okey(ov, x, s).get("freddy_question") or s["question"]
     for t in tantou():
         sk, _ = load(t)
         fn = FREDDY_FILE[(t["kousyu"], t["subj"])]

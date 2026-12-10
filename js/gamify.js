@@ -27,8 +27,8 @@ const QUESTION_COUNTS = {
             tantei: 123, youyaku: 128 },                                                     // 6,955
   sansu:  { bakuhatsu: 160, keisan: 1992, bun: 849, zu: 1191, kisoku: 1179, tokusan: 707, baai: 646, kazu: 919,
             wariai: 847, hayasa: 302, rittai: 471 },                                         // 9,263（2026-07-31 比例・反比例40問）
-  rika:   { shokubutsu: 997, doubutsu: 1024, jintai: 250, sora: 786, tenki: 496, mono: 882, kitai: 298,
-            daichi: 490, suiyoueki: 515, denki: 518, chikara: 596, hikari_oto: 314 },        // 7,166（2026-07-28 小4理科の全42回を30問以上に）
+  rika:   { shokubutsu: 1084, doubutsu: 1043, jintai: 250, sora: 948, tenki: 496, mono: 950, kitai: 298,
+            daichi: 490, suiyoueki: 527, denki: 518, chikara: 623, hikari_oto: 314 },        // 7,541（2026-07-28 小4理科の全42回を30問以上に）
   shakai: { kokudo: 640, sangyo: 649, rekishi: 640, komin: 645 },                            // 2,574
 };
 // 通常問題の表（QUESTION_COUNTS）の外にある問題の「小問」の数（本人指摘 2026-09-19：
