@@ -15,6 +15,7 @@
   ★担当を絞るとき: --only hs1C,hs2C
 """
 import io, json, os, re, sys, shutil, datetime
+import xml.etree.ElementTree as ET
 sys.stdout.reconfigure(encoding="utf-8")
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 W = os.path.join(BASE, "docs", "_genbo", "koushu5")
@@ -214,6 +215,11 @@ def check():
             tot[0] += 1
             if not x["id"].startswith(t["id"].lower() + "_"): print("!! id", x["id"]); bad += 1
             if x.get("category") not in TSUJO[subj(t)]: print("!! category", x["id"], x.get("category")); bad += 1
+            # ★2026-12-10 hr1K1 大問2 の図に同じ属性が2つ（fill= が2回）→ フレディ公開の段で止まった。ここで先に止める
+            for sv in [x.get("svg")] + [s.get("svg") for s in x["steps"]]:
+                if not sv: continue
+                try: ET.fromstring(sv)
+                except ET.ParseError as e: print("!! 図がXMLでない", x["id"], e); bad += 1
             for s in x["steps"]:
                 tot[1] += 1
                 if not s.get("publish"): continue
