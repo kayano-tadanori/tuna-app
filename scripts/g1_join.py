@@ -395,6 +395,11 @@ def build_daimon(doc, it, g3, problems, notes, rows=None):
             if miss and all(x in SPEED and SPEED[x] in shown for x in miss) and u"速さ" in shown:
                 notes.append(u"%s step%d: 『%s』の字は問いかけに無いが、『速さ』と時間の単位があるので通した" % (hg, i, u"・".join(miss)))
                 miss = []
+            # ★答えが小さい「4ヵ所」で問いかけが「何カ所」（同じ字の大小・異体。2026-12-10・春期講習 No.3 講義Ⅰ C問題 大問3）。この1組だけ
+            KASHO = (u"ヵ所", u"カ所", u"ヶ所", u"か所", u"箇所")
+            if len(miss) == 1 and miss[0] in KASHO and any(k in shown for k in KASHO):
+                notes.append(u"%s step%d: 単位『%s』の字は問いかけに無いが、同じ意味の『〜所』があるので通した" % (hg, i, miss[0]))
+                miss = []
             # ★「何はい」で問うて答えが「10ぱい」（助数詞の音の変化。2026-11-10・小3最レ No.23 大問3）。この1組だけ
             if miss == [u"ぱい"] and (u"はい" in shown or u"杯" in shown):
                 notes.append(u"%s step%d: 単位『ぱい』の字は問いかけに無いが、『はい』があるので通した" % (hg, i))

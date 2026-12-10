@@ -7592,5 +7592,340 @@
     "difficulty": 1,
     "unit": "倍数・約数",
     "src": "HG-10767 2026年度 小5 志望校判定オープン模試 算数 大問2(6)(6)"
+  },
+  {
+    "id": "sn_k5hs1c_1_1",
+    "question": "兄弟4人でいくつかのみかんを分けました。4人のうち一人に持っているみかんの数をきいたところ5個と答えました。また長男と四男のみかんの数の合計は次男の2倍，次男と四男のみかんの数の合計は三男の2倍です。いま四男がみかんを1個食べたところ，四男のみかんの数は次男の半分になりました。\n長男と四男のみかんの数の合計は偶数ですか，奇数ですか。",
+    "answer": "偶数",
+    "choices": [
+      "偶数",
+      "奇数"
+    ],
+    "meaning": "問題文に「長男と四男のみかんの数の合計は次男の2倍」とあります。どんな整数でも、2倍した数は2でわり切れる数、つまり偶数です。長男と四男の合計は「次男×2」と同じ大きさなので、2でわり切れます。だから、長男と四男のみかんの数の合計は偶数です。",
+    "grade": 5,
+    "difficulty": 2,
+    "unit": "数の性質",
+    "src": "HG-12731 2026年度 小5 春期講習 算数 No.1 講義Ⅰ 整数 C問題 大問1(1)"
+  },
+  {
+    "id": "sn_k5hs1c_1_2",
+    "question": "兄弟4人でいくつかのみかんを分けました。4人のうち一人に持っているみかんの数をきいたところ5個と答えました。また長男と四男のみかんの数の合計は次男の2倍，次男と四男のみかんの数の合計は三男の2倍です。いま四男がみかんを1個食べたところ，四男のみかんの数は次男の半分になりました。\nみかんを5個持っていた人は誰ですか。",
+    "answer": "三男",
+    "choices": [
+      "長男",
+      "次男",
+      "三男",
+      "四男"
+    ],
+    "meaning": "「2倍」の式から、偶数の人を順に見つけます。①四男が1個食べたら次男の半分→（四男－1）×2＝次男なので、次男は偶数。②次男＋四男＝三男×2で和は偶数。次男が偶数なので、四男も偶数（偶数＋奇数は奇数になってしまう）。③長男＋四男＝次男×2で和は偶数。四男が偶数なので、長男も偶数。長男・次男・四男は偶数個なので、奇数の5個を持てるのは三男だけです。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "数の性質",
+    "src": "HG-12731 2026年度 小5 春期講習 算数 No.1 講義Ⅰ 整数 C問題 大問1(2)"
+  },
+  {
+    "id": "sn_k5hs1c_3_1",
+    "question": "ある3けたの整数から，その各位の数を逆に並べて作った3けたの整数をひくと693になります。もとの3けたの整数は何通り考えられますか。",
+    "answer": "20",
+    "meaning": "もとの数の百の位をA、十の位をB、一の位をCとすると、もとの数は100×A＋10×B＋C、逆に並べた数は100×C＋10×B＋A。引くと10×Bは消えて、99×A－99×C＝693。693÷99＝7なので、A－C＝7。逆に並べた数も3けたなので一の位Cに0は使えず、（A，C）は（9，2）と（8，1）の2組。Bは引き算で消えるので0〜9のどれでもよく10通り。10×2＝20で、20通りです。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "数の性質",
+    "src": "HG-12733 2026年度 小5 春期講習 算数 No.1 講義Ⅰ 整数 C問題 大問3(2)"
+  },
+  {
+    "id": "sn_k5hs1c_4_1",
+    "question": "11＋14＋17＋20＋23＋………＋41 を計算すると，286になります。\n1か所の＋の記号をぬかして，つづけて4けたの数とみて計算したところ，3157になりました。どの数字のあとの＋の記号をぬかしたのですか。",
+    "answer": "29",
+    "meaning": "2けたの数Aのあとの＋をぬかして、次の2けたの数Bとつなげると「AB」という4けたの数になります。このときAは上の2けたに上がるので100×Aの大きさになり、Bはそのまま。だから、ふえた分は100×A－A＝99×Aです。正しい合計は286、ぬかしたときは3157なので、ふえた分は3157－286＝2871。99×A＝2871より、A＝2871÷99＝29。29のあとの＋をぬかしました。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "数の性質",
+    "src": "HG-12734 2026年度 小5 春期講習 算数 No.1 講義Ⅰ 整数 C問題 大問4"
+  },
+  {
+    "id": "sn_k5hs2c_3_1",
+    "question": "次の計器は，Dの針が1回転すると，Cの針が1目もり進み，Cの針が1回転すると，Bの針が1目もり進み，Bの針が1回転するとAの針が1目もり進むようになっています。はじめ，A，B，C，Dの針はすべて0をさしています。\nDが100目もり進むと，Aの針はどの目もりをさしますか。",
+    "answer": "1",
+    "meaning": "はじめは全部の針が0をさしています。図の目もりを読むと、Aは0〜5の6目もり、Bは0〜4の5目もり、Cは0〜3の4目もり、Dは0〜2の3目もり。Dが3目もり進むと1回転してCが1目もり進む。Cが1回転（4目もり）するとBが1目もり進むので、Bの1目もりはDの 3×4＝12目もり分。Aの1目もりはBの1回転（5目もり）分で、Dの 12×5＝60目もり分。100÷60＝1あまり40 なので、Aは1目もり進んで1をさす。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "N進法",
+    "src": "HG-12773 2026年度 小5 春期講習 算数 No.1 講義Ⅱ 数える C問題 大問3(1)",
+    "svg": "<svg viewBox=\"0 0 1050 315\" xmlns=\"http://www.w3.org/2000/svg\" style=\"display:block;margin:0 auto;max-width:100%\">\n<rect x=\"8\" y=\"7\" width=\"1034\" height=\"301\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<circle cx=\"147\" cy=\"162\" r=\"118\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<text x=\"147.0\" y=\"157.0\" font-size=\"125\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">A</text>\n<text x=\"150.0\" y=\"67.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">0</text>\n<text x=\"238.0\" y=\"120.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">1</text>\n<text x=\"235.0\" y=\"212.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">2</text>\n<text x=\"150.0\" y=\"258.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">3</text>\n<text x=\"65.0\" y=\"212.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">4</text>\n<text x=\"60.0\" y=\"118.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">5</text>\n<circle cx=\"405\" cy=\"162\" r=\"115\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<text x=\"405.0\" y=\"157.0\" font-size=\"125\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">B</text>\n<text x=\"407.0\" y=\"67.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">0</text>\n<text x=\"492.0\" y=\"135.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">1</text>\n<text x=\"463.0\" y=\"238.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">2</text>\n<text x=\"348.0\" y=\"238.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">3</text>\n<text x=\"318.0\" y=\"125.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">4</text>\n<circle cx=\"656\" cy=\"162\" r=\"114\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<text x=\"656.0\" y=\"157.0\" font-size=\"125\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">C</text>\n<text x=\"656.0\" y=\"65.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">0</text>\n<text x=\"758.0\" y=\"158.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">1</text>\n<text x=\"656.0\" y=\"255.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">2</text>\n<text x=\"558.0\" y=\"158.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">3</text>\n<circle cx=\"908\" cy=\"155\" r=\"117\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<text x=\"908.0\" y=\"150.0\" font-size=\"125\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">D</text>\n<text x=\"908.0\" y=\"60.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">0</text>\n<text x=\"988.0\" y=\"205.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">1</text>\n<text x=\"827.0\" y=\"207.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">2</text>\n</svg>"
+  },
+  {
+    "id": "sn_k5hs2c_3_2",
+    "question": "次の計器は，Dの針が1回転すると，Cの針が1目もり進み，Cの針が1回転すると，Bの針が1目もり進み，Bの針が1回転するとAの針が1目もり進むようになっています。はじめ，A，B，C，Dの針はすべて0をさしています。\n（A，B，C，D）が（3，3，3，0）になるのは，Dの針が何目もり進んだときですか。",
+    "answer": "225",
+    "meaning": "十進法が数えやすいのは位の大きさが分かっているから。そこで位の大きさを先に決める。Dの1目もりを1とすると、Cの1目もりはDの3目もり分で3、Bの1目もりはCの4目もり分で 3×4＝12、Aの1目もりはBの5目もり分で 12×5＝60（目もりの数は図から、Dは3、Cは4、Bは5）。(3，3，3，0) は、60が3つで180、12が3つで36、3が3つで9、Dは0。合わせて 180＋36＋9＝225目もり。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "N進法",
+    "src": "HG-12773 2026年度 小5 春期講習 算数 No.1 講義Ⅱ 数える C問題 大問3(2)",
+    "svg": "<svg viewBox=\"0 0 1050 315\" xmlns=\"http://www.w3.org/2000/svg\" style=\"display:block;margin:0 auto;max-width:100%\">\n<rect x=\"8\" y=\"7\" width=\"1034\" height=\"301\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<circle cx=\"147\" cy=\"162\" r=\"118\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<text x=\"147.0\" y=\"157.0\" font-size=\"125\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">A</text>\n<text x=\"150.0\" y=\"67.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">0</text>\n<text x=\"238.0\" y=\"120.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">1</text>\n<text x=\"235.0\" y=\"212.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">2</text>\n<text x=\"150.0\" y=\"258.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">3</text>\n<text x=\"65.0\" y=\"212.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">4</text>\n<text x=\"60.0\" y=\"118.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">5</text>\n<circle cx=\"405\" cy=\"162\" r=\"115\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<text x=\"405.0\" y=\"157.0\" font-size=\"125\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">B</text>\n<text x=\"407.0\" y=\"67.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">0</text>\n<text x=\"492.0\" y=\"135.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">1</text>\n<text x=\"463.0\" y=\"238.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">2</text>\n<text x=\"348.0\" y=\"238.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">3</text>\n<text x=\"318.0\" y=\"125.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">4</text>\n<circle cx=\"656\" cy=\"162\" r=\"114\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<text x=\"656.0\" y=\"157.0\" font-size=\"125\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">C</text>\n<text x=\"656.0\" y=\"65.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">0</text>\n<text x=\"758.0\" y=\"158.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">1</text>\n<text x=\"656.0\" y=\"255.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">2</text>\n<text x=\"558.0\" y=\"158.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">3</text>\n<circle cx=\"908\" cy=\"155\" r=\"117\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<text x=\"908.0\" y=\"150.0\" font-size=\"125\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">D</text>\n<text x=\"908.0\" y=\"60.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">0</text>\n<text x=\"988.0\" y=\"205.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">1</text>\n<text x=\"827.0\" y=\"207.0\" font-size=\"30\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">2</text>\n</svg>"
+  },
+  {
+    "id": "sn_k5hs2c_4_1",
+    "question": "下図のように，直線を2等分してそれぞれを図アのように0，1とし，さらにそれを2等分して図イのように00，01，10，11とします。このことを何回かつづけていくと図エのような32等分された直線ができました。\n図エで [10000] としるされる部分は左から何番目ですか。",
+    "answer": "17",
+    "meaning": "0と1の2種類の文字だけで表しているので、2進法と考える。図エの区切りには、左から 00000，00001，00010，… と、2進法で0，1，2，…を表したものが順にならぶ。[10000]の位は左から16，8，4，2，1なので、10000は16を表す。左はしの00000が0なので、0から数えて16までは 16＋1＝17番目。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "N進法",
+    "src": "HG-12774 2026年度 小5 春期講習 算数 No.1 講義Ⅱ 数える C問題 大問4(2)",
+    "svg": "<svg viewBox=\"0 0 605 480\" xmlns=\"http://www.w3.org/2000/svg\" style=\"display:block;margin:0 auto;max-width:100%\">\n<rect x=\"7\" y=\"7\" width=\"591\" height=\"465\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<text x=\"33.0\" y=\"34.0\" font-size=\"25\" text-anchor=\"start\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">図ア</text>\n<text x=\"165.0\" y=\"49.0\" font-size=\"26\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">[0]</text>\n<text x=\"440.0\" y=\"52.0\" font-size=\"26\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">[1]</text>\n<line x1=\"29\" y1=\"79\" x2=\"576\" y2=\"79\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<line x1=\"29.0\" y1=\"70\" x2=\"29.0\" y2=\"88\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<line x1=\"302.5\" y1=\"70\" x2=\"302.5\" y2=\"88\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<line x1=\"576.0\" y1=\"70\" x2=\"576.0\" y2=\"88\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<text x=\"33.0\" y=\"139.0\" font-size=\"25\" text-anchor=\"start\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">図イ</text>\n<text x=\"100.0\" y=\"175.0\" font-size=\"26\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">[00]</text>\n<text x=\"232.0\" y=\"175.0\" font-size=\"26\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">[01]</text>\n<text x=\"373.0\" y=\"175.0\" font-size=\"26\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">[10]</text>\n<text x=\"511.0\" y=\"175.0\" font-size=\"26\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">[11]</text>\n<line x1=\"29\" y1=\"199\" x2=\"576\" y2=\"199\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<line x1=\"29.0\" y1=\"190\" x2=\"29.0\" y2=\"208\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<line x1=\"165.8\" y1=\"190\" x2=\"165.8\" y2=\"208\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<line x1=\"302.5\" y1=\"190\" x2=\"302.5\" y2=\"208\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<line x1=\"439.2\" y1=\"190\" x2=\"439.2\" y2=\"208\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<line x1=\"576.0\" y1=\"190\" x2=\"576.0\" y2=\"208\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<text x=\"33.0\" y=\"262.0\" font-size=\"25\" text-anchor=\"start\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">図ウ</text>\n<text x=\"63.2\" y=\"297.0\" font-size=\"21\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">[000]</text>\n<text x=\"131.6\" y=\"297.0\" font-size=\"21\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">[001]</text>\n<text x=\"199.9\" y=\"297.0\" font-size=\"21\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">[010]</text>\n<text x=\"268.3\" y=\"297.0\" font-size=\"21\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">[011]</text>\n<text x=\"336.7\" y=\"297.0\" font-size=\"21\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">[100]</text>\n<text x=\"405.1\" y=\"297.0\" font-size=\"21\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">[101]</text>\n<text x=\"473.4\" y=\"297.0\" font-size=\"21\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">[110]</text>\n<text x=\"541.8\" y=\"297.0\" font-size=\"21\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">[111]</text>\n<line x1=\"29\" y1=\"324\" x2=\"576\" y2=\"324\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<line x1=\"29.0\" y1=\"315\" x2=\"29.0\" y2=\"333\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<line x1=\"97.4\" y1=\"315\" x2=\"97.4\" y2=\"333\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<line x1=\"165.8\" y1=\"315\" x2=\"165.8\" y2=\"333\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<line x1=\"234.1\" y1=\"315\" x2=\"234.1\" y2=\"333\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<line x1=\"302.5\" y1=\"315\" x2=\"302.5\" y2=\"333\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<line x1=\"370.9\" y1=\"315\" x2=\"370.9\" y2=\"333\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<line x1=\"439.2\" y1=\"315\" x2=\"439.2\" y2=\"333\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<line x1=\"507.6\" y1=\"315\" x2=\"507.6\" y2=\"333\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<line x1=\"576.0\" y1=\"315\" x2=\"576.0\" y2=\"333\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<line x1=\"303\" y1=\"338\" x2=\"303\" y2=\"427\" stroke=\"#4f9eff\" stroke-width=\"2\" stroke-dasharray=\"2 3\"/>\n<text x=\"33.0\" y=\"397.0\" font-size=\"25\" text-anchor=\"start\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">図エ</text>\n<line x1=\"29\" y1=\"458\" x2=\"576\" y2=\"458\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<line x1=\"29.0\" y1=\"449\" x2=\"29.0\" y2=\"467\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<line x1=\"66.0\" y1=\"449\" x2=\"66.0\" y2=\"467\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<line x1=\"100.0\" y1=\"449\" x2=\"100.0\" y2=\"467\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<line x1=\"508.0\" y1=\"449\" x2=\"508.0\" y2=\"467\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<line x1=\"541.0\" y1=\"449\" x2=\"541.0\" y2=\"467\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<line x1=\"576.0\" y1=\"449\" x2=\"576.0\" y2=\"467\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<line x1=\"116\" y1=\"448\" x2=\"490\" y2=\"448\" stroke=\"#4f9eff\" stroke-width=\"2\" stroke-dasharray=\"2 3\"/>\n</svg>"
+  },
+  {
+    "id": "sn_k5hs4c_3_1",
+    "question": "なぞのバビロニア人プートレ氏は私達とは違う数の表し方をします。整数と小数を分かつ小数点にあたるものが°で，1より小さな大きさを表すのに1を60等分した大きさ1'を使っています。例えば1°6'は私達の使う数で表すと1.1にあたります。そして，プートレ氏はバビロニアでは計算の名人だったそうで，ではちょっとこの名人の計算に挑戦してみましょう。\n30° 48'÷4° 24'の答えをプートレ氏の数字で答えなさい。（°や'の記号は打たずに，°の前の数だけを打ちなさい。）",
+    "answer": "7",
+    "meaning": "プートレ氏の数では「°」が小数点、1'は1を60等分した大きさなので、1°＝60'。わかりにくいときは、1種類の単位'にそろえます。30°48'＝30×60＋48＝1848'、4°24'＝4×60＋24＝264'。1848'÷264'＝7。答えは7°（°の前の数が7）です。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "N進法",
+    "src": "HG-12853 2026年度 小5 春期講習 算数 No.2 講義Ⅱ 測る C問題 大問3(2)"
+  },
+  {
+    "id": "sn_k5hs5c_3_1",
+    "question": "下の図のように同じ大きさの２つの円に８等分の印◍，１２等分の印●をつけます。そしてこの２つの輪を２つの印◍●が１番多く重なるようにぴったり重ねます。何カ所で重なりますか。",
+    "answer": "4",
+    "meaning": "まず1組の印をぴったり重ねて、そこを出発点にする。8等分の印は、1周の □/8 のところ（1/8, 2/8, …, 8/8）。12等分の印は、1周の □/12 のところ（1/12, 2/12, …, 12/12）。2つの印が重なるのは、□/8 と □/12 が同じ大きさになるところ。2/8＝3/12、4/8＝6/12、6/8＝9/12、8/8＝12/12（出発点）のときだけ同じになる。だから重なるのは4カ所",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "倍数・約数",
+    "src": "HG-12893 2026年度 小5 春期講習 算数 No.3 講義Ⅰ 分数 C問題 大問3",
+    "svg": "<svg viewBox=\"0 0 840 420\" xmlns=\"http://www.w3.org/2000/svg\" style=\"display:block;margin:0 auto;max-width:100%\">\n<circle cx=\"200\" cy=\"207\" r=\"176\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<circle cx=\"631\" cy=\"206\" r=\"176\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<!-- 左：8等分の印（印刷は灰色の●） -->\n<circle cx=\"362.6\" cy=\"274.4\" r=\"15\" fill=\"#8a93a6\" stroke=\"#e8ecf5\" stroke-width=\"1\"/>\n<circle cx=\"267.4\" cy=\"369.6\" r=\"15\" fill=\"#8a93a6\" stroke=\"#e8ecf5\" stroke-width=\"1\"/>\n<circle cx=\"132.6\" cy=\"369.6\" r=\"15\" fill=\"#8a93a6\" stroke=\"#e8ecf5\" stroke-width=\"1\"/>\n<circle cx=\"37.4\" cy=\"274.4\" r=\"15\" fill=\"#8a93a6\" stroke=\"#e8ecf5\" stroke-width=\"1\"/>\n<circle cx=\"37.4\" cy=\"139.6\" r=\"15\" fill=\"#8a93a6\" stroke=\"#e8ecf5\" stroke-width=\"1\"/>\n<circle cx=\"132.6\" cy=\"44.4\" r=\"15\" fill=\"#8a93a6\" stroke=\"#e8ecf5\" stroke-width=\"1\"/>\n<circle cx=\"267.4\" cy=\"44.4\" r=\"15\" fill=\"#8a93a6\" stroke=\"#e8ecf5\" stroke-width=\"1\"/>\n<circle cx=\"362.6\" cy=\"139.6\" r=\"15\" fill=\"#8a93a6\" stroke=\"#e8ecf5\" stroke-width=\"1\"/>\n<!-- 右：12等分の印（印刷は黒の●） -->\n<circle cx=\"807.0\" cy=\"206.0\" r=\"15\" fill=\"#e8ecf5\"/>\n<circle cx=\"783.4\" cy=\"294.0\" r=\"15\" fill=\"#e8ecf5\"/>\n<circle cx=\"719.0\" cy=\"358.4\" r=\"15\" fill=\"#e8ecf5\"/>\n<circle cx=\"631.0\" cy=\"382.0\" r=\"15\" fill=\"#e8ecf5\"/>\n<circle cx=\"543.0\" cy=\"358.4\" r=\"15\" fill=\"#e8ecf5\"/>\n<circle cx=\"478.6\" cy=\"294.0\" r=\"15\" fill=\"#e8ecf5\"/>\n<circle cx=\"455.0\" cy=\"206.0\" r=\"15\" fill=\"#e8ecf5\"/>\n<circle cx=\"478.6\" cy=\"118.0\" r=\"15\" fill=\"#e8ecf5\"/>\n<circle cx=\"543.0\" cy=\"53.6\" r=\"15\" fill=\"#e8ecf5\"/>\n<circle cx=\"631.0\" cy=\"30.0\" r=\"15\" fill=\"#e8ecf5\"/>\n<circle cx=\"719.0\" cy=\"53.6\" r=\"15\" fill=\"#e8ecf5\"/>\n<circle cx=\"783.4\" cy=\"118.0\" r=\"15\" fill=\"#e8ecf5\"/>\n</svg>"
+  },
+  {
+    "id": "sn_k5hs5c_4_1",
+    "question": "図１のようなたてに２枚，横に３枚長方形を並べて作った大きな長方形に１本の対角線をひくと，この対角線は４つの部分にわけられます。では図２の大きな長方形に同じように１本の対角線をひくとこの対角線はいくつの部分にわけられますか。",
+    "answer": "15",
+    "meaning": "図2は、横に9枚、たてに7枚の長方形がならんでいる。対角線を左下から右上へたどると、たて棒と交わるたびに区切られ、たて棒で9等分される（1/9, 2/9, …, 9/9 の目もり）。横棒とも交わるたびに区切られ、横棒で7等分される（1/7, 2/7, …, 7/7 の目もり）。目もり1つが部分1つの終わりなので、目もりの数が部分の数。□/9 と □/7 が一致するのは、いちばん端の 9/9＝7/7 の1カ所だけなので、重なった1つをひいて 9＋7−1＝15",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "倍数・約数",
+    "src": "HG-12894 2026年度 小5 春期講習 算数 No.3 講義Ⅰ 分数 C問題 大問4",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 875 567\" style=\"display:block;margin:0 auto;max-width:100%\"><svg x=\"228\" y=\"0\" width=\"419\" height=\"178\" viewBox=\"0 0 419 178\">\n<rect x=\"10\" y=\"10\" width=\"399.0\" height=\"124.8\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"2\"/>\n<line x1=\"143.0\" y1=\"10\" x2=\"143.0\" y2=\"134.8\" stroke=\"#4f9eff\" stroke-width=\"2\"/>\n<line x1=\"276.0\" y1=\"10\" x2=\"276.0\" y2=\"134.8\" stroke=\"#4f9eff\" stroke-width=\"2\"/>\n<line x1=\"10\" y1=\"72.4\" x2=\"409.0\" y2=\"72.4\" stroke=\"#4f9eff\" stroke-width=\"2\"/>\n<line x1=\"10\" y1=\"134.8\" x2=\"409.0\" y2=\"10\" stroke=\"#e8ecf5\" stroke-width=\"2\"/>\n<circle cx=\"74.6\" cy=\"114.6\" r=\"6\" fill=\"#e8ecf5\"/>\n<circle cx=\"163.6\" cy=\"86.8\" r=\"6\" fill=\"#e8ecf5\"/>\n<circle cx=\"253.8\" cy=\"58.5\" r=\"6\" fill=\"#e8ecf5\"/>\n<circle cx=\"344.8\" cy=\"30.1\" r=\"6\" fill=\"#e8ecf5\"/>\n<text x=\"206.8\" y=\"162.8\" fill=\"#e8ecf5\" font-size=\"18\" text-anchor=\"middle\">図1</text>\n</svg><svg x=\"0\" y=\"194\" width=\"875\" height=\"373\" viewBox=\"0 0 875 373\">\n<rect x=\"10\" y=\"10\" width=\"855.6\" height=\"319.2\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"2\"/>\n<line x1=\"105.1\" y1=\"10\" x2=\"105.1\" y2=\"329.2\" stroke=\"#4f9eff\" stroke-width=\"2\"/>\n<line x1=\"200.1\" y1=\"10\" x2=\"200.1\" y2=\"329.2\" stroke=\"#4f9eff\" stroke-width=\"2\"/>\n<line x1=\"295.2\" y1=\"10\" x2=\"295.2\" y2=\"329.2\" stroke=\"#4f9eff\" stroke-width=\"2\"/>\n<line x1=\"390.3\" y1=\"10\" x2=\"390.3\" y2=\"329.2\" stroke=\"#4f9eff\" stroke-width=\"2\"/>\n<line x1=\"485.3\" y1=\"10\" x2=\"485.3\" y2=\"329.2\" stroke=\"#4f9eff\" stroke-width=\"2\"/>\n<line x1=\"580.4\" y1=\"10\" x2=\"580.4\" y2=\"329.2\" stroke=\"#4f9eff\" stroke-width=\"2\"/>\n<line x1=\"675.5\" y1=\"10\" x2=\"675.5\" y2=\"329.2\" stroke=\"#4f9eff\" stroke-width=\"2\"/>\n<line x1=\"770.5\" y1=\"10\" x2=\"770.5\" y2=\"329.2\" stroke=\"#4f9eff\" stroke-width=\"2\"/>\n<line x1=\"10\" y1=\"55.6\" x2=\"865.6\" y2=\"55.6\" stroke=\"#4f9eff\" stroke-width=\"2\"/>\n<line x1=\"10\" y1=\"101.2\" x2=\"865.6\" y2=\"101.2\" stroke=\"#4f9eff\" stroke-width=\"2\"/>\n<line x1=\"10\" y1=\"146.8\" x2=\"865.6\" y2=\"146.8\" stroke=\"#4f9eff\" stroke-width=\"2\"/>\n<line x1=\"10\" y1=\"192.4\" x2=\"865.6\" y2=\"192.4\" stroke=\"#4f9eff\" stroke-width=\"2\"/>\n<line x1=\"10\" y1=\"238.0\" x2=\"865.6\" y2=\"238.0\" stroke=\"#4f9eff\" stroke-width=\"2\"/>\n<line x1=\"10\" y1=\"283.6\" x2=\"865.6\" y2=\"283.6\" stroke=\"#4f9eff\" stroke-width=\"2\"/>\n<text x=\"444.4\" y=\"357.2\" fill=\"#e8ecf5\" font-size=\"18\" text-anchor=\"middle\">図2</text>\n</svg></svg>"
+  },
+  {
+    "id": "sn_k5ns2c_1_1",
+    "question": "分母が36で分子が2から35までの分数\n2/36，3/36，4/36，……，35/36 について，\n約分できる分数は何個ありますか。",
+    "answer": "23",
+    "meaning": "36を素数のかけ算にすると 36＝2×2×3×3。だから分子が2か3でわり切れれば、分母といっしょにわれるので約分できる。分子2〜35のうち、2の倍数は 35÷2＝17あまり1 で17個、3の倍数は 35÷3＝11あまり2 で11個。6の倍数（2でも3でもわり切れる数）は 35÷6＝5あまり5 で5個あり、2回数えているので1回分引く。(17＋11)－5＝23個。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "倍数・約数",
+    "src": "HG-13071 2026年度 小5 夏期講習 算数 No.1 講義Ⅱ 数の性質 約数・倍数 問題C 大問1(1)"
+  },
+  {
+    "id": "sn_k5ns2c_1_2",
+    "question": "分母が36で分子が2から35までの分数\n2/36，3/36，4/36，……，35/36 について，\n約分すると分子が1になる分数は何個ありますか。",
+    "answer": "7",
+    "meaning": "約分して分子が1になるのは、分子が分母36の約数のとき（たとえば 4/36＝1/9）。36の約数は 1，2，3，4，6，9，12，18，36。分子は2から35までなので、1と36はのぞく。残りの 2，3，4，6，9，12，18 の7個。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "倍数・約数",
+    "src": "HG-13071 2026年度 小5 夏期講習 算数 No.1 講義Ⅱ 数の性質 約数・倍数 問題C 大問1(2)"
+  },
+  {
+    "id": "sn_k5ns2c_2_1",
+    "question": "21個の分数があるきまりにしたがって，次のように並んでいます。\n2/22，3/21，4/20，……，22/2 について，\n整数になるのは何個ありますか。",
+    "answer": "6",
+    "meaning": "この列は分子が1ずつふえ、分母が1ずつへるので、分子＋分母はいつも24。分数が整数になるのは、分子が分母でわり切れるとき。分子＝24－分母なので、分母が24の約数なら分子も分母でわり切れる。24の約数 1，2，3，4，6，8，12，24 のうち、分母になる2から22までのものは 2，3，4，6，8，12 の6個。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "倍数・約数",
+    "src": "HG-13072 2026年度 小5 夏期講習 算数 No.1 講義Ⅱ 数の性質 約数・倍数 問題C 大問2(2)"
+  },
+  {
+    "id": "sn_k5ns2c_2_2",
+    "question": "21個の分数があるきまりにしたがって，次のように並んでいます。\n2/22，3/21，4/20，……，22/2 について，\n約分できる分数は何個ありますか。",
+    "answer": "15",
+    "meaning": "この列は分子が1ずつふえ、分母が1ずつへるので、分子＋分母はいつも24。24＝2×2×2×3 なので、分子が2でわり切れれば分母（24－分子）も2でわり切れ、3でも同じ。だから分子が2か3でわり切れれば約分できる。分子2〜22のうち、2の倍数は 22÷2＝11個、3の倍数は 22÷3＝7あまり1 で7個、6の倍数は 22÷6＝3あまり4 で3個（2回数えたので引く）。(11＋7)－3＝15個。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "倍数・約数",
+    "src": "HG-13072 2026年度 小5 夏期講習 算数 No.1 講義Ⅱ 数の性質 約数・倍数 問題C 大問2(1)"
+  },
+  {
+    "id": "sn_k5ns2c_3_1",
+    "question": "次の□にあてはまる数を求めなさい。\n6でわっても9でわっても3あまる数は100までに□個あります。",
+    "answer": "6",
+    "meaning": "6でわっても9でわっても3あまる数は、6と9の公倍数に3をたした数。6と9の最小公倍数は18なので、18×□＋3 の形。□＝0のとき3、□＝5のとき93で、□＝6だと111になり100をこえる。100までにあるのは □＝0から5までの6個。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "倍数・約数",
+    "src": "HG-13073 2026年度 小5 夏期講習 算数 No.1 講義Ⅱ 数の性質 約数・倍数 問題C 大問3(1)"
+  },
+  {
+    "id": "sn_k5ns2c_3_2",
+    "question": "次の□にあてはまる数を求めなさい。\n6でわると3あまり，8でわると5あまり，15でわると12あまる3けたの数は□個あります。",
+    "answer": "8",
+    "meaning": "6でわると3あまる数はあと3で6でわり切れる。8でわると5あまる数もあと3、15でわると12あまる数もあと3でわり切れる（不足が共通）。だから6と8と15の公倍数より3小さい数。最小公倍数は120なので 120×□－3。3けたになるのは □＝1（117）から □＝8（957）まで。□＝9だと1077で3けたをこえる。よって8個。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "倍数・約数",
+    "src": "HG-13073 2026年度 小5 夏期講習 算数 No.1 講義Ⅱ 数の性質 約数・倍数 問題C 大問3(4)"
+  },
+  {
+    "id": "sn_k5ns2c_3_3",
+    "question": "次の□にあてはまる数を求めなさい。\n12でわると8あまり，8でわると4あまる数は100までに□個あります。",
+    "answer": "4",
+    "meaning": "12でわると8あまる数はあと4で12でわり切れ、8でわると4あまる数もあと4で8でわり切れる（不足が共通）。だから12と8の公倍数より4小さい数。最小公倍数は24なので 24×□－4。□＝1のとき20、□＝4のとき92、□＝5だと116で100をこえる。100までにあるのは □＝1から4までの4個。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "倍数・約数",
+    "src": "HG-13073 2026年度 小5 夏期講習 算数 No.1 講義Ⅱ 数の性質 約数・倍数 問題C 大問3(3)"
+  },
+  {
+    "id": "sn_k5ns2c_3_4",
+    "question": "次の□にあてはまる数を求めなさい。\n4でわっても6でわっても18でわっても2あまる3けたの数は□個あります。",
+    "answer": "25",
+    "meaning": "4でわっても6でわっても18でわっても2あまる数は、4と6と18の公倍数に2をたした数。最小公倍数は36なので 36×□＋2。□＝2だと74で2けた、□＝3だと110で3けた。□＝27だと974、□＝28だと1010で4けた。3けたになるのは □＝3から27までなので、27－3＋1＝25個。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "倍数・約数",
+    "src": "HG-13073 2026年度 小5 夏期講習 算数 No.1 講義Ⅱ 数の性質 約数・倍数 問題C 大問3(2)"
+  },
+  {
+    "id": "sn_k5ns2c_4_1",
+    "question": "次の□にあてはまる数を求めなさい。\n9でわると6あまり，11でわると3あまる最小の整数は□です。",
+    "answer": "69",
+    "meaning": "9でわって6あまる数を小さい順に書き出すと 6，15，24，33，42，51，60，69，…。11でわって3あまる数は 3，14，25，36，47，58，69，…。両方の列に出てくる数をさがすと、最初に重なるのが69。これが最小の整数。（べつのやり方：9の列の6と11の列の3の差は3。両方の列を1つずつ進めるごとに、11の列が11－9＝2ずつ追いつくが、差の3は2ずつちぢめても0にならない。そこで9の列を1つ進めた15と3で考える。差の12は2ずつちぢまるので 12÷2＝6回で追いつく。3＋11×6＝69）",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "倍数・約数",
+    "src": "HG-13074 2026年度 小5 夏期講習 算数 No.1 講義Ⅱ 数の性質 約数・倍数 問題C 大問4(1)"
+  },
+  {
+    "id": "sn_k5ns2c_4_2",
+    "question": "次の□にあてはまる数を求めなさい。\n7でわると2あまり，8でわると4あまり，17でわると13あまる最小の整数は□です。",
+    "answer": "268",
+    "meaning": "8でわると4あまる数はあと4で8でわり切れ、17でわると13あまる数もあと4で17でわり切れる（不足が共通）。だから8と17の公倍数136より4小さい数で、136×□－4 → 132，268，404，…。この中で7でわると2あまるものを小さい方から調べる。132÷7＝18あまり6 でちがう。268÷7＝38あまり2 であう。よって268。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "倍数・約数",
+    "src": "HG-13074 2026年度 小5 夏期講習 算数 No.1 講義Ⅱ 数の性質 約数・倍数 問題C 大問4(2)"
+  },
+  {
+    "id": "sn_k5ns2c_6_1",
+    "question": "1から200までのすべての整数が1つずつ書かれているカードが全部で200枚あります。このカードをA君，B君，C君の順に次のように取っていきます。\nA君は，4の倍数のカードを全て取る。\nB君は，5の倍数のカードを全て取る。\nC君は，7の倍数のカードを全て取る。\nB君は何枚のカードを取りましたか。",
+    "answer": "30",
+    "meaning": "B君はA君のあとに取るので、5の倍数のうち、A君がもう取った4の倍数でもあるもの（4と5の公倍数＝20の倍数）は残っていない。5の倍数は 200÷5＝40枚、20の倍数は 200÷20＝10枚。B君が取ったのは 40－10＝30枚。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "倍数・約数",
+    "src": "HG-13076 2026年度 小5 夏期講習 算数 No.1 講義Ⅱ 数の性質 約数・倍数 問題C 大問6(1)"
+  },
+  {
+    "id": "sn_k5ns2c_6_2",
+    "question": "1から200までのすべての整数が1つずつ書かれているカードが全部で200枚あります。このカードをA君，B君，C君の順に次のように取っていきます。\nA君は，4の倍数のカードを全て取る。\nB君は，5の倍数のカードを全て取る。\nC君は，7の倍数のカードを全て取る。\nC君が取り終わったとき，カードは何枚残っていますか。",
+    "answer": "103",
+    "meaning": "最後に残るのは4でも5でも7でもわり切れない数。そこで4か5か7でわり切れる数を数えて200から引く。4の倍数50枚、5の倍数40枚、7の倍数 200÷7＝28あまり4 で28枚。2回数えた公倍数を引く：20の倍数10枚、35の倍数5枚、28の倍数7枚。3つとも（140の倍数）は1枚で、引きすぎたので足す。200－(50＋40＋28－10－5－7＋1)＝103枚。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "倍数・約数",
+    "src": "HG-13076 2026年度 小5 夏期講習 算数 No.1 講義Ⅱ 数の性質 約数・倍数 問題C 大問6(2)"
+  },
+  {
+    "id": "sn_k5ns2c_7_1",
+    "question": "直線をひき，それを何等分かする点に印をつけます。ただし，両端には印をつけません。また印が重なったらそれは1個として数えます。\n9等分する点と12等分する点に印をつけると，印は何個つきますか。",
+    "answer": "17",
+    "meaning": "印が重なる場所をそろえるため、直線全体を9と12の最小公倍数の36メモリとする。9等分の点は 36÷9＝4メモリごとで、両はしをのぞいて 9－1＝8個。12等分の点は 36÷12＝3メモリごとで 12－1＝11個。重なるのは4と3の公倍数の12メモリごとで、36÷12－1＝2個。重なった印は1個と数えるので、8＋11－2＝17個。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "倍数・約数",
+    "src": "HG-13077 2026年度 小5 夏期講習 算数 No.1 講義Ⅱ 数の性質 約数・倍数 問題C 大問7(1)"
+  },
+  {
+    "id": "sn_k5ns2c_7_2",
+    "question": "直線をひき，それを何等分かする点に印をつけます。ただし，両端には印をつけません。また印が重なったらそれは1個として数えます。\n4等分する点と6等分する点と9等分する点に印をつけると，印は何個つきますか。",
+    "answer": "13",
+    "meaning": "全体を4と6と9の最小公倍数の36メモリとする。4等分の点は9メモリごとで 4－1＝3個、6等分は6メモリごとで 6－1＝5個、9等分は4メモリごとで 9－1＝8個。重なる点は、4等分の点（9メモリごと）と6等分の点（6メモリごと）が18メモリごとで 36÷18－1＝1個、6等分の点（6メモリごと）と9等分の点（4メモリごと）が12メモリごとで 36÷12－1＝2個、4等分の点（9メモリごと）と9等分の点（4メモリごと）は36メモリごとで0個、3つとも重なる点も0個。3＋5＋8－(1＋2＋0)＋0＝13個。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "倍数・約数",
+    "src": "HG-13077 2026年度 小5 夏期講習 算数 No.1 講義Ⅱ 数の性質 約数・倍数 問題C 大問7(2)"
+  },
+  {
+    "id": "sn_k5ns2c_8_1",
+    "question": "たて13cm，横35cmの長方形の板からあまりなく，切り取る枚数ができるだけ少なくなるように正方形の板を切り取ります。何枚の正方形を切り取ることができますか。",
+    "answer": "9",
+    "meaning": "枚数を少なくするには、短いほうの辺を1辺とする正方形を、取れるだけ取っていく。たて13・横35からは1辺13の正方形が2枚取れて、35－13×2＝9 が残る（13×9の長方形）。そこから1辺9の正方形1枚で、13－9＝4 が残る（9×4）。そこから1辺4の正方形2枚で、9－4×2＝1 が残る（4×1）。最後に1辺1の正方形4枚。合わせて 2＋1＋2＋4＝9枚。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "倍数・約数",
+    "src": "HG-13078 2026年度 小5 夏期講習 算数 No.1 講義Ⅱ 数の性質 約数・倍数 問題C 大問8"
+  },
+  {
+    "id": "sn_k5ns4c_5_1",
+    "question": "次の式のxとyにあてはまる整数を求めなさい。\n6×x＋7×y＝65　［y］",
+    "answer": "5",
+    "meaning": "6×xは，xがいくつでも6でわりきれる（あまり0）。7は6でわるとあまり1なので，7×yを6でわったあまりは，yを6でわったあまりと同じになる。65÷6＝10あまり5なので，左がわの合計も6でわるとあまり5。だからyを6でわるとあまり5で，yは5，11，…が考えられるが，7×11＝77は65より大きいので，y＝5。答えは5。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "数の性質",
+    "src": "HG-13155 2026年度 小5 夏期講習 算数 No.2 講義Ⅱ 数の性質 規則性の利用 問題C 大問5(1)"
+  },
+  {
+    "id": "sn_k5ns4c_5_2",
+    "question": "次の式のxとyにあてはまる整数を求めなさい。\n6×x＋7×y＝65　［x］",
+    "answer": "5",
+    "meaning": "6×xは，xがいくつでも6でわりきれる（あまり0）。7は6でわるとあまり1なので，7×yを6でわったあまりは，yを6でわったあまりと同じになる。65÷6＝10あまり5なので，左がわの合計も6でわるとあまり5。だからyを6でわるとあまり5で，yは5，11，…が考えられるが，7×11＝77は65より大きいので，y＝5。すると6×x＝65－7×5＝30なので，x＝30÷6＝5で，答えは5。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "数の性質",
+    "src": "HG-13155 2026年度 小5 夏期講習 算数 No.2 講義Ⅱ 数の性質 規則性の利用 問題C 大問5(1)"
+  },
+  {
+    "id": "sn_k5ns4c_5_3",
+    "question": "次の式のxとyにあてはまる整数を求めなさい。\n23×x＋25×y＝749　［y］",
+    "answer": "18",
+    "meaning": "23×xは，xがいくつでも23でわりきれる（あまり0）。25は23でわるとあまり2なので，25×yを23でわったあまりは，2×yを23でわったあまりと同じになる。749÷23＝32あまり13なので，2×yを23でわるとあまり13。25×30＝750は749より大きいので，yは29以下で，2×yは58以下。2×yを23でわるとあまり13になる58以下の数は13と36だけで，2×yは偶数なので36。よって2×y＝36で，y＝18。答えは18。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "数の性質",
+    "src": "HG-13155 2026年度 小5 夏期講習 算数 No.2 講義Ⅱ 数の性質 規則性の利用 問題C 大問5(2)"
+  },
+  {
+    "id": "sn_k5ns4c_5_4",
+    "question": "次の式のxとyにあてはまる整数を求めなさい。\n23×x＋25×y＝749　［x］",
+    "answer": "13",
+    "meaning": "23×xは，xがいくつでも23でわりきれる（あまり0）。25は23でわるとあまり2なので，25×yを23でわったあまりは，2×yを23でわったあまりと同じになる。749÷23＝32あまり13なので，2×yを23でわるとあまり13。25×30＝750は749より大きいので，yは29以下で，2×yは58以下。2×yを23でわるとあまり13になる58以下の数は13と36だけで，2×yは偶数なので36。よって2×y＝36で，y＝18。すると23×x＝749－25×18＝749－450＝299なので，x＝299÷23＝13で，答えは13。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "数の性質",
+    "src": "HG-13155 2026年度 小5 夏期講習 算数 No.2 講義Ⅱ 数の性質 規則性の利用 問題C 大問5(2)"
+  },
+  {
+    "id": "sn_k5ns4c_6_1",
+    "question": "1個の重さが10g，13g，25gのおもりがいくつかあり，その重さの合計が262gのとき，それぞれのおもりの個数は何通り考えられますか。\n　ただし，どれも少なくとも1個はあるものとします。",
+    "answer": "8",
+    "meaning": "10gをx個，13gをy個，25gをz個とすると，10×x＋13×y＋25×z＝262。10と25は5の倍数なので，10×xと25×zは5でわりきれる。262÷5はあまり2なので，13×yも5でわるとあまり2でなければならない。13×yを5でわったあまりを y＝1，2，3，4 と調べると，13→3，26→1，39→4，52→2 なので，y＝4のときはじめてあまり2になる。13×5＝65は5でわりきれるので，あまりは5回ごとにくり返し，yは4，9，14，…と5ずつふえる数。y＝19だと13×19＝247で，残り15gでは10gと25gを1個ずつ使うこともできないのでだめ。y＝4のとき，残り210gを10gと25gで作る組は（25gの個数，10gの個数）＝（8，1）（6，6）（4，11）（2，16）の4通り。y＝9のとき，残り145gで（5，2）（3，7）（1，12）の3通り。y＝14のとき，残り80gで（2，3）の1通り。合わせて4＋3＋1＝8で，答えは8通り。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "数の性質",
+    "src": "HG-13156 2026年度 小5 夏期講習 算数 No.2 講義Ⅱ 数の性質 規則性の利用 問題C 大問6"
+  },
+  {
+    "id": "sn_k5ns4c_8_1",
+    "question": "ある長さの線について，2等分する点を1個かきこみ，3等分する点を2個かきこみ，……と続けます。\n32等分する点をかきこむとき，すでにかかれた点と重ならない点は何個ありますか。",
+    "answer": "16",
+    "meaning": "32等分した目もりに，はしから1番，2番，…，32番と番号をつける（32番は線の右はし）。番号が2の倍数の目もりは，もっと少ない等分のときにすでにかかれている（たとえば2番は16等分の1番，4番は8等分の1番と同じ場所）。32＝2×2×2×2×2なので，重なるのは番号が2の倍数のときだけで，32÷2＝16個（右はしの32番もここに入っている）。番号が奇数の目もりは重ならないので，32－16＝16で，答えは16個。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "倍数・約数",
+    "src": "HG-13158 2026年度 小5 夏期講習 算数 No.2 講義Ⅱ 数の性質 規則性の利用 問題C 大問8(1)"
+  },
+  {
+    "id": "sn_k5ns4c_8_2",
+    "question": "ある長さの線について，2等分する点を1個かきこみ，3等分する点を2個かきこみ，……と続けます。\n180等分する点をかきこむとき，すでにかかれた点と重ならない点は何個ありますか。",
+    "answer": "48",
+    "meaning": "180等分した目もりに，はしから1番〜180番と番号をつける（180番は線の右はし）。180＝2×2×3×3×5なので，番号が2の倍数なら90等分，3の倍数なら60等分，5の倍数なら36等分のときにかいた点と重なる。2の倍数は180÷2＝90個，3の倍数は180÷3＝60個，5の倍数は180÷5＝36個。このままでは2つの数の公倍数を2回数えているので，2と3の公倍数180÷6＝30個，2と5の公倍数180÷10＝18個，3と5の公倍数180÷15＝12個を引く。すると2と3と5の公倍数（180÷30＝6個）が1回も数えられなくなるので，たしもどす。重なる点は90＋60＋36－（30＋18＋12）＋6＝132個。よって180－132＝48で，答えは48個。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "倍数・約数",
+    "src": "HG-13158 2026年度 小5 夏期講習 算数 No.2 講義Ⅱ 数の性質 規則性の利用 問題C 大問8(2)"
   }
 ]

@@ -10929,5 +10929,238 @@
     "difficulty": 3,
     "unit": "群数列",
     "src": "HG-10777 2026年度 小5 志望校判定オープン模試 算数 大問3(4)"
+  },
+  {
+    "id": "sr_k5hs2c_1_1",
+    "question": "1から10までの整数を順に書いていくと，「1，2，3，4，5，6，7，8，9，1，0」と11個の数字を書きます。\n1から500までの整数を順に書いていくと何個の数字を書きますか。",
+    "answer": "1392",
+    "meaning": "整数の個数と書く数字の個数はちがう。2けたの数は1個で数字2個、3けたなら3個。そこで、けたごとに分けて数える。1けたは1〜9の9個で数字9個。2けたは10〜99の90個で 90×2＝180個。3けたは100〜500の401個で 401×3＝1203個。合わせて 9＋180＋1203＝1392個。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "規則性・数列",
+    "src": "HG-12771 2026年度 小5 春期講習 算数 No.1 講義Ⅱ 数える C問題 大問1(1)"
+  },
+  {
+    "id": "sr_k5hs2c_1_2",
+    "question": "1から10までの整数を順に書いていくと，「1，2，3，4，5，6，7，8，9，1，0」と11個の数字を書きます。\n1から順に整数を書いていくとき，90番目に書く数字を求めなさい。",
+    "answer": "5",
+    "meaning": "1けたの数1〜9で数字を9個使う。残り 90－9＝81個の数字で2けたの数を書く。2けたの数は1個で2文字なので 81÷2＝40あまり1。2けたの数を40個書き終えて、41個目の数の1文字目（十の位）が90番目。41個目の2けたの数は、1けたの9個とあわせて 9＋41＝50 で、整数の50。その十の位なので5。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "規則性・数列",
+    "src": "HG-12771 2026年度 小5 春期講習 算数 No.1 講義Ⅱ 数える C問題 大問1(2)"
+  },
+  {
+    "id": "sr_k5hs2c_2_1",
+    "question": "下の図のように奇数を順番に並べていきます。\n6段目の右端の数を求めなさい。",
+    "answer": "41",
+    "meaning": "数をおはじきとして、何個ならんでいるかで考える。1段目に1個、2段目に2個、…と、段の数と同じ個数ならぶ。6段目までにならぶ数は 1＋2＋3＋…＋6＝21個。だから6段目の右はしは21番目の奇数。奇数の□番目は 2×□－1 なので、2×21－1＝41。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "群数列",
+    "src": "HG-12772 2026年度 小5 春期講習 算数 No.1 講義Ⅱ 数える C問題 大問2(1)",
+    "svg": "<svg viewBox=\"0 0 400 220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"display:block;margin:0 auto;max-width:100%\">\n<rect x=\"7\" y=\"6\" width=\"385\" height=\"208\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<text x=\"142.0\" y=\"31.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">1</text>\n<text x=\"113.0\" y=\"74.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">3</text>\n<text x=\"175.0\" y=\"74.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">5</text>\n<text x=\"83.0\" y=\"114.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">7</text>\n<text x=\"143.0\" y=\"114.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">9</text>\n<text x=\"207.0\" y=\"114.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">11</text>\n<text x=\"59.0\" y=\"156.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">13</text>\n<text x=\"122.0\" y=\"156.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">15</text>\n<text x=\"182.0\" y=\"156.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">17</text>\n<text x=\"242.0\" y=\"156.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">19</text>\n<text x=\"342.0\" y=\"31.0\" font-size=\"25\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">1段目</text>\n<text x=\"342.0\" y=\"68.0\" font-size=\"25\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">2段目</text>\n<text x=\"342.0\" y=\"111.0\" font-size=\"25\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">3段目</text>\n<text x=\"342.0\" y=\"153.0\" font-size=\"25\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">4段目</text>\n<circle cx=\"24.0\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"51.6\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"79.2\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"106.8\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"134.4\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"162.0\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"189.6\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"217.2\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"244.8\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"272.4\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n</svg>"
+  },
+  {
+    "id": "sr_k5hs2c_2_2",
+    "question": "下の図のように奇数を順番に並べていきます。\n99は何段目の左から何番目に書きますか。　［段目］",
+    "answer": "10",
+    "meaning": "まず99が何番目の奇数かを考える。奇数の□番目は 2×□－1 なので、(99＋1)÷2＝50番目。9段目までにならぶ数は 1＋2＋…＋9＝45個で、50個にたりない。10段目には10個ならぶので、10段目までだと 45＋10＝55個。50番目はこの中に入るので、99は10段目。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "群数列",
+    "src": "HG-12772 2026年度 小5 春期講習 算数 No.1 講義Ⅱ 数える C問題 大問2(2)",
+    "svg": "<svg viewBox=\"0 0 400 220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"display:block;margin:0 auto;max-width:100%\">\n<rect x=\"7\" y=\"6\" width=\"385\" height=\"208\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<text x=\"142.0\" y=\"31.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">1</text>\n<text x=\"113.0\" y=\"74.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">3</text>\n<text x=\"175.0\" y=\"74.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">5</text>\n<text x=\"83.0\" y=\"114.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">7</text>\n<text x=\"143.0\" y=\"114.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">9</text>\n<text x=\"207.0\" y=\"114.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">11</text>\n<text x=\"59.0\" y=\"156.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">13</text>\n<text x=\"122.0\" y=\"156.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">15</text>\n<text x=\"182.0\" y=\"156.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">17</text>\n<text x=\"242.0\" y=\"156.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">19</text>\n<text x=\"342.0\" y=\"31.0\" font-size=\"25\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">1段目</text>\n<text x=\"342.0\" y=\"68.0\" font-size=\"25\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">2段目</text>\n<text x=\"342.0\" y=\"111.0\" font-size=\"25\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">3段目</text>\n<text x=\"342.0\" y=\"153.0\" font-size=\"25\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">4段目</text>\n<circle cx=\"24.0\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"51.6\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"79.2\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"106.8\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"134.4\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"162.0\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"189.6\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"217.2\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"244.8\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"272.4\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n</svg>"
+  },
+  {
+    "id": "sr_k5hs2c_2_3",
+    "question": "下の図のように奇数を順番に並べていきます。\n99は何段目の左から何番目に書きますか。　［番目］",
+    "answer": "5",
+    "meaning": "99は (99＋1)÷2＝50番目の奇数。9段目までにならぶ数は 1＋2＋…＋9＝45個なので、99は10段目に入り、10段目の中では 50－45＝5番目。各段は左から小さい順にならぶので、99は10段目の左から5番目。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "群数列",
+    "src": "HG-12772 2026年度 小5 春期講習 算数 No.1 講義Ⅱ 数える C問題 大問2(2)",
+    "svg": "<svg viewBox=\"0 0 400 220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"display:block;margin:0 auto;max-width:100%\">\n<rect x=\"7\" y=\"6\" width=\"385\" height=\"208\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"2.5\"/>\n<text x=\"142.0\" y=\"31.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">1</text>\n<text x=\"113.0\" y=\"74.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">3</text>\n<text x=\"175.0\" y=\"74.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">5</text>\n<text x=\"83.0\" y=\"114.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">7</text>\n<text x=\"143.0\" y=\"114.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">9</text>\n<text x=\"207.0\" y=\"114.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">11</text>\n<text x=\"59.0\" y=\"156.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">13</text>\n<text x=\"122.0\" y=\"156.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">15</text>\n<text x=\"182.0\" y=\"156.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">17</text>\n<text x=\"242.0\" y=\"156.0\" font-size=\"28\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">19</text>\n<text x=\"342.0\" y=\"31.0\" font-size=\"25\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">1段目</text>\n<text x=\"342.0\" y=\"68.0\" font-size=\"25\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">2段目</text>\n<text x=\"342.0\" y=\"111.0\" font-size=\"25\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">3段目</text>\n<text x=\"342.0\" y=\"153.0\" font-size=\"25\" text-anchor=\"middle\" dominant-baseline=\"central\" fill=\"#e8ecf5\" font-family=\"sans-serif\">4段目</text>\n<circle cx=\"24.0\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"51.6\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"79.2\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"106.8\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"134.4\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"162.0\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"189.6\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"217.2\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"244.8\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n<circle cx=\"272.4\" cy=\"194\" r=\"2.2\" fill=\"#e8ecf5\"/>\n</svg>"
+  },
+  {
+    "id": "sr_k5ns4c_1_1",
+    "question": "下の図はある規則にしたがって，★と☆を並べたものです。\n☆だけが並んでいる列は，第1列から第50列までに何列ありますか。",
+    "answer": "8",
+    "meaning": "図を段ごとに横に見ると，上の段は★☆の2列，まん中の段は★☆☆の3列，下の段は★★★☆☆☆の6列で，同じ並びをくり返している。2と3と6の最小公倍数は6なので，3つの段は6列ごとにそろって同じ並びにもどる。第1列〜第6列の中で☆だけの列は第6列の1列だけ。50÷6＝8あまり2なので，6列のセットが8回あり，あまりの2列（第1列・第2列と同じ並び）には☆だけの列はない。だから1×8＝8で，答えは8列。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "周期算",
+    "src": "HG-13151 2026年度 小5 夏期講習 算数 No.2 講義Ⅱ 数の性質 規則性の利用 問題C 大問1(1)",
+    "svg": "<svg viewBox=\"0 0 600 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"display:block;margin:0 auto;max-width:100%\">\n<text x=\"19.0\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"19.0\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">1</text>\n<text x=\"19.0\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"19.0,66.0 21.0,71.3 26.6,71.5 22.2,75.0 23.7,80.5 19.0,77.4 14.3,80.5 15.8,75.0 11.4,71.5 17.0,71.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"19.0,89.0 21.0,94.3 26.6,94.5 22.2,98.0 23.7,103.5 19.0,100.4 14.3,103.5 15.8,98.0 11.4,94.5 17.0,94.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"19.0,113.0 21.0,118.3 26.6,118.5 22.2,122.0 23.7,127.5 19.0,124.4 14.3,127.5 15.8,122.0 11.4,118.5 17.0,118.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<text x=\"55.6\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"55.6\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">2</text>\n<text x=\"55.6\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"55.6,66.0 57.6,71.3 63.2,71.5 58.8,75.0 60.3,80.5 55.6,77.4 50.9,80.5 52.4,75.0 48.0,71.5 53.6,71.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"55.6,89.0 57.6,94.3 63.2,94.5 58.8,98.0 60.3,103.5 55.6,100.4 50.9,103.5 52.4,98.0 48.0,94.5 53.6,94.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"55.6,113.0 57.6,118.3 63.2,118.5 58.8,122.0 60.3,127.5 55.6,124.4 50.9,127.5 52.4,122.0 48.0,118.5 53.6,118.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<text x=\"92.2\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"92.2\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">3</text>\n<text x=\"92.2\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"92.2,66.0 94.2,71.3 99.8,71.5 95.4,75.0 96.9,80.5 92.2,77.4 87.5,80.5 89.0,75.0 84.6,71.5 90.2,71.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"92.2,89.0 94.2,94.3 99.8,94.5 95.4,98.0 96.9,103.5 92.2,100.4 87.5,103.5 89.0,98.0 84.6,94.5 90.2,94.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"92.2,113.0 94.2,118.3 99.8,118.5 95.4,122.0 96.9,127.5 92.2,124.4 87.5,127.5 89.0,122.0 84.6,118.5 90.2,118.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<text x=\"128.8\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"128.8\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">4</text>\n<text x=\"128.8\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"128.8,66.0 130.8,71.3 136.4,71.5 132.0,75.0 133.5,80.5 128.8,77.4 124.1,80.5 125.6,75.0 121.2,71.5 126.8,71.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"128.8,89.0 130.8,94.3 136.4,94.5 132.0,98.0 133.5,103.5 128.8,100.4 124.1,103.5 125.6,98.0 121.2,94.5 126.8,94.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"128.8,113.0 130.8,118.3 136.4,118.5 132.0,122.0 133.5,127.5 128.8,124.4 124.1,127.5 125.6,122.0 121.2,118.5 126.8,118.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<text x=\"165.4\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"165.4\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">5</text>\n<text x=\"165.4\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"165.4,66.0 167.4,71.3 173.0,71.5 168.6,75.0 170.1,80.5 165.4,77.4 160.7,80.5 162.2,75.0 157.8,71.5 163.5,71.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"165.4,89.0 167.4,94.3 173.0,94.5 168.6,98.0 170.1,103.5 165.4,100.4 160.7,103.5 162.2,98.0 157.8,94.5 163.5,94.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"165.4,113.0 167.4,118.3 173.0,118.5 168.6,122.0 170.1,127.5 165.4,124.4 160.7,127.5 162.2,122.0 157.8,118.5 163.5,118.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<text x=\"202.0\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"202.0\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">6</text>\n<text x=\"202.0\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"202.0,66.0 204.0,71.3 209.6,71.5 205.2,75.0 206.7,80.5 202.0,77.4 197.3,80.5 198.8,75.0 194.4,71.5 200.1,71.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"202.0,89.0 204.0,94.3 209.6,94.5 205.2,98.0 206.7,103.5 202.0,100.4 197.3,103.5 198.8,98.0 194.4,94.5 200.1,94.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"202.0,113.0 204.0,118.3 209.6,118.5 205.2,122.0 206.7,127.5 202.0,124.4 197.3,127.5 198.8,122.0 194.4,118.5 200.1,118.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<text x=\"238.6\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"238.6\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">7</text>\n<text x=\"238.6\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"238.6,66.0 240.6,71.3 246.3,71.5 241.8,75.0 243.3,80.5 238.6,77.4 233.9,80.5 235.4,75.0 231.0,71.5 236.7,71.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"238.6,89.0 240.6,94.3 246.3,94.5 241.8,98.0 243.3,103.5 238.6,100.4 233.9,103.5 235.4,98.0 231.0,94.5 236.7,94.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"238.6,113.0 240.6,118.3 246.3,118.5 241.8,122.0 243.3,127.5 238.6,124.4 233.9,127.5 235.4,122.0 231.0,118.5 236.7,118.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<text x=\"275.2\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"275.2\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">8</text>\n<text x=\"275.2\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"275.2,66.0 277.2,71.3 282.9,71.5 278.4,75.0 280.0,80.5 275.2,77.4 270.5,80.5 272.1,75.0 267.6,71.5 273.3,71.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"275.2,89.0 277.2,94.3 282.9,94.5 278.4,98.0 280.0,103.5 275.2,100.4 270.5,103.5 272.1,98.0 267.6,94.5 273.3,94.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"275.2,113.0 277.2,118.3 282.9,118.5 278.4,122.0 280.0,127.5 275.2,124.4 270.5,127.5 272.1,122.0 267.6,118.5 273.3,118.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<text x=\"311.9\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"311.9\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">9</text>\n<text x=\"311.9\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"311.9,66.0 313.8,71.3 319.5,71.5 315.1,75.0 316.6,80.5 311.9,77.4 307.2,80.5 308.7,75.0 304.2,71.5 309.9,71.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"311.9,89.0 313.8,94.3 319.5,94.5 315.1,98.0 316.6,103.5 311.9,100.4 307.2,103.5 308.7,98.0 304.2,94.5 309.9,94.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"311.9,113.0 313.8,118.3 319.5,118.5 315.1,122.0 316.6,127.5 311.9,124.4 307.2,127.5 308.7,122.0 304.2,118.5 309.9,118.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<text x=\"348.5\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"348.5\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">10</text>\n<text x=\"348.5\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"348.5,66.0 350.4,71.3 356.1,71.5 351.7,75.0 353.2,80.5 348.5,77.4 343.8,80.5 345.3,75.0 340.9,71.5 346.5,71.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"348.5,89.0 350.4,94.3 356.1,94.5 351.7,98.0 353.2,103.5 348.5,100.4 343.8,103.5 345.3,98.0 340.9,94.5 346.5,94.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"348.5,113.0 350.4,118.3 356.1,118.5 351.7,122.0 353.2,127.5 348.5,124.4 343.8,127.5 345.3,122.0 340.9,118.5 346.5,118.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<text x=\"385.1\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"385.1\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">11</text>\n<text x=\"385.1\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"385.1,66.0 387.0,71.3 392.7,71.5 388.3,75.0 389.8,80.5 385.1,77.4 380.4,80.5 381.9,75.0 377.5,71.5 383.1,71.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"385.1,89.0 387.0,94.3 392.7,94.5 388.3,98.0 389.8,103.5 385.1,100.4 380.4,103.5 381.9,98.0 377.5,94.5 383.1,94.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"385.1,113.0 387.0,118.3 392.7,118.5 388.3,122.0 389.8,127.5 385.1,124.4 380.4,127.5 381.9,122.0 377.5,118.5 383.1,118.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<text x=\"421.7\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"421.7\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">12</text>\n<text x=\"421.7\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"421.7,66.0 423.7,71.3 429.3,71.5 424.9,75.0 426.4,80.5 421.7,77.4 417.0,80.5 418.5,75.0 414.1,71.5 419.7,71.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"421.7,89.0 423.7,94.3 429.3,94.5 424.9,98.0 426.4,103.5 421.7,100.4 417.0,103.5 418.5,98.0 414.1,94.5 419.7,94.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"421.7,113.0 423.7,118.3 429.3,118.5 424.9,122.0 426.4,127.5 421.7,124.4 417.0,127.5 418.5,122.0 414.1,118.5 419.7,118.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<text x=\"458.3\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"458.3\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">13</text>\n<text x=\"458.3\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"458.3,66.0 460.3,71.3 465.9,71.5 461.5,75.0 463.0,80.5 458.3,77.4 453.6,80.5 455.1,75.0 450.7,71.5 456.3,71.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"458.3,89.0 460.3,94.3 465.9,94.5 461.5,98.0 463.0,103.5 458.3,100.4 453.6,103.5 455.1,98.0 450.7,94.5 456.3,94.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"458.3,113.0 460.3,118.3 465.9,118.5 461.5,122.0 463.0,127.5 458.3,124.4 453.6,127.5 455.1,122.0 450.7,118.5 456.3,118.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<text x=\"494.9\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"494.9\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">14</text>\n<text x=\"494.9\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"494.9,66.0 496.9,71.3 502.5,71.5 498.1,75.0 499.6,80.5 494.9,77.4 490.2,80.5 491.7,75.0 487.3,71.5 492.9,71.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"494.9,89.0 496.9,94.3 502.5,94.5 498.1,98.0 499.6,103.5 494.9,100.4 490.2,103.5 491.7,98.0 487.3,94.5 492.9,94.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"494.9,113.0 496.9,118.3 502.5,118.5 498.1,122.0 499.6,127.5 494.9,124.4 490.2,127.5 491.7,122.0 487.3,118.5 492.9,118.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<text x=\"531.5\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"531.5\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">15</text>\n<text x=\"531.5\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"531.5,66.0 533.5,71.3 539.1,71.5 534.7,75.0 536.2,80.5 531.5,77.4 526.8,80.5 528.3,75.0 523.9,71.5 529.5,71.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"531.5,89.0 533.5,94.3 539.1,94.5 534.7,98.0 536.2,103.5 531.5,100.4 526.8,103.5 528.3,98.0 523.9,94.5 529.5,94.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"531.5,113.0 533.5,118.3 539.1,118.5 534.7,122.0 536.2,127.5 531.5,124.4 526.8,127.5 528.3,122.0 523.9,118.5 529.5,118.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<text x=\"568.5\" y=\"78.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">…</text>\n<text x=\"568.5\" y=\"101.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">…</text>\n<text x=\"568.5\" y=\"125.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">…</text>\n</svg>"
+  },
+  {
+    "id": "sr_k5ns4c_1_2",
+    "question": "下の図はある規則にしたがって，★と☆を並べたものです。\nこの規則にしたがって，★と☆を第1列から第80列まで並べるには★は何個あればよいですか。",
+    "answer": "108",
+    "meaning": "上の段は★☆，まん中の段は★☆☆，下の段は★★★☆☆☆のくり返しなので，6列（2と3と6の最小公倍数）を1セットにして考える。1セットの中の★は，上の段3個・まん中の段2個・下の段3個で，合わせて8個。80÷6＝13あまり2なので，13セットとあまり2列。あまりの2列は第1列（★3個）と第2列（★1個）と同じ並びなので★は4個。よって8×13＋4＝108で，答えは108個。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "周期算",
+    "src": "HG-13151 2026年度 小5 夏期講習 算数 No.2 講義Ⅱ 数の性質 規則性の利用 問題C 大問1(2)",
+    "svg": "<svg viewBox=\"0 0 600 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"display:block;margin:0 auto;max-width:100%\">\n<text x=\"19.0\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"19.0\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">1</text>\n<text x=\"19.0\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"19.0,66.0 21.0,71.3 26.6,71.5 22.2,75.0 23.7,80.5 19.0,77.4 14.3,80.5 15.8,75.0 11.4,71.5 17.0,71.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"19.0,89.0 21.0,94.3 26.6,94.5 22.2,98.0 23.7,103.5 19.0,100.4 14.3,103.5 15.8,98.0 11.4,94.5 17.0,94.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"19.0,113.0 21.0,118.3 26.6,118.5 22.2,122.0 23.7,127.5 19.0,124.4 14.3,127.5 15.8,122.0 11.4,118.5 17.0,118.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<text x=\"55.6\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"55.6\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">2</text>\n<text x=\"55.6\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"55.6,66.0 57.6,71.3 63.2,71.5 58.8,75.0 60.3,80.5 55.6,77.4 50.9,80.5 52.4,75.0 48.0,71.5 53.6,71.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"55.6,89.0 57.6,94.3 63.2,94.5 58.8,98.0 60.3,103.5 55.6,100.4 50.9,103.5 52.4,98.0 48.0,94.5 53.6,94.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"55.6,113.0 57.6,118.3 63.2,118.5 58.8,122.0 60.3,127.5 55.6,124.4 50.9,127.5 52.4,122.0 48.0,118.5 53.6,118.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<text x=\"92.2\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"92.2\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">3</text>\n<text x=\"92.2\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"92.2,66.0 94.2,71.3 99.8,71.5 95.4,75.0 96.9,80.5 92.2,77.4 87.5,80.5 89.0,75.0 84.6,71.5 90.2,71.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"92.2,89.0 94.2,94.3 99.8,94.5 95.4,98.0 96.9,103.5 92.2,100.4 87.5,103.5 89.0,98.0 84.6,94.5 90.2,94.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"92.2,113.0 94.2,118.3 99.8,118.5 95.4,122.0 96.9,127.5 92.2,124.4 87.5,127.5 89.0,122.0 84.6,118.5 90.2,118.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<text x=\"128.8\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"128.8\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">4</text>\n<text x=\"128.8\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"128.8,66.0 130.8,71.3 136.4,71.5 132.0,75.0 133.5,80.5 128.8,77.4 124.1,80.5 125.6,75.0 121.2,71.5 126.8,71.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"128.8,89.0 130.8,94.3 136.4,94.5 132.0,98.0 133.5,103.5 128.8,100.4 124.1,103.5 125.6,98.0 121.2,94.5 126.8,94.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"128.8,113.0 130.8,118.3 136.4,118.5 132.0,122.0 133.5,127.5 128.8,124.4 124.1,127.5 125.6,122.0 121.2,118.5 126.8,118.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<text x=\"165.4\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"165.4\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">5</text>\n<text x=\"165.4\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"165.4,66.0 167.4,71.3 173.0,71.5 168.6,75.0 170.1,80.5 165.4,77.4 160.7,80.5 162.2,75.0 157.8,71.5 163.5,71.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"165.4,89.0 167.4,94.3 173.0,94.5 168.6,98.0 170.1,103.5 165.4,100.4 160.7,103.5 162.2,98.0 157.8,94.5 163.5,94.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"165.4,113.0 167.4,118.3 173.0,118.5 168.6,122.0 170.1,127.5 165.4,124.4 160.7,127.5 162.2,122.0 157.8,118.5 163.5,118.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<text x=\"202.0\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"202.0\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">6</text>\n<text x=\"202.0\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"202.0,66.0 204.0,71.3 209.6,71.5 205.2,75.0 206.7,80.5 202.0,77.4 197.3,80.5 198.8,75.0 194.4,71.5 200.1,71.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"202.0,89.0 204.0,94.3 209.6,94.5 205.2,98.0 206.7,103.5 202.0,100.4 197.3,103.5 198.8,98.0 194.4,94.5 200.1,94.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"202.0,113.0 204.0,118.3 209.6,118.5 205.2,122.0 206.7,127.5 202.0,124.4 197.3,127.5 198.8,122.0 194.4,118.5 200.1,118.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<text x=\"238.6\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"238.6\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">7</text>\n<text x=\"238.6\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"238.6,66.0 240.6,71.3 246.3,71.5 241.8,75.0 243.3,80.5 238.6,77.4 233.9,80.5 235.4,75.0 231.0,71.5 236.7,71.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"238.6,89.0 240.6,94.3 246.3,94.5 241.8,98.0 243.3,103.5 238.6,100.4 233.9,103.5 235.4,98.0 231.0,94.5 236.7,94.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"238.6,113.0 240.6,118.3 246.3,118.5 241.8,122.0 243.3,127.5 238.6,124.4 233.9,127.5 235.4,122.0 231.0,118.5 236.7,118.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<text x=\"275.2\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"275.2\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">8</text>\n<text x=\"275.2\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"275.2,66.0 277.2,71.3 282.9,71.5 278.4,75.0 280.0,80.5 275.2,77.4 270.5,80.5 272.1,75.0 267.6,71.5 273.3,71.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"275.2,89.0 277.2,94.3 282.9,94.5 278.4,98.0 280.0,103.5 275.2,100.4 270.5,103.5 272.1,98.0 267.6,94.5 273.3,94.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"275.2,113.0 277.2,118.3 282.9,118.5 278.4,122.0 280.0,127.5 275.2,124.4 270.5,127.5 272.1,122.0 267.6,118.5 273.3,118.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<text x=\"311.9\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"311.9\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">9</text>\n<text x=\"311.9\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"311.9,66.0 313.8,71.3 319.5,71.5 315.1,75.0 316.6,80.5 311.9,77.4 307.2,80.5 308.7,75.0 304.2,71.5 309.9,71.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"311.9,89.0 313.8,94.3 319.5,94.5 315.1,98.0 316.6,103.5 311.9,100.4 307.2,103.5 308.7,98.0 304.2,94.5 309.9,94.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"311.9,113.0 313.8,118.3 319.5,118.5 315.1,122.0 316.6,127.5 311.9,124.4 307.2,127.5 308.7,122.0 304.2,118.5 309.9,118.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<text x=\"348.5\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"348.5\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">10</text>\n<text x=\"348.5\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"348.5,66.0 350.4,71.3 356.1,71.5 351.7,75.0 353.2,80.5 348.5,77.4 343.8,80.5 345.3,75.0 340.9,71.5 346.5,71.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"348.5,89.0 350.4,94.3 356.1,94.5 351.7,98.0 353.2,103.5 348.5,100.4 343.8,103.5 345.3,98.0 340.9,94.5 346.5,94.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"348.5,113.0 350.4,118.3 356.1,118.5 351.7,122.0 353.2,127.5 348.5,124.4 343.8,127.5 345.3,122.0 340.9,118.5 346.5,118.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<text x=\"385.1\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"385.1\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">11</text>\n<text x=\"385.1\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"385.1,66.0 387.0,71.3 392.7,71.5 388.3,75.0 389.8,80.5 385.1,77.4 380.4,80.5 381.9,75.0 377.5,71.5 383.1,71.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"385.1,89.0 387.0,94.3 392.7,94.5 388.3,98.0 389.8,103.5 385.1,100.4 380.4,103.5 381.9,98.0 377.5,94.5 383.1,94.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"385.1,113.0 387.0,118.3 392.7,118.5 388.3,122.0 389.8,127.5 385.1,124.4 380.4,127.5 381.9,122.0 377.5,118.5 383.1,118.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<text x=\"421.7\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"421.7\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">12</text>\n<text x=\"421.7\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"421.7,66.0 423.7,71.3 429.3,71.5 424.9,75.0 426.4,80.5 421.7,77.4 417.0,80.5 418.5,75.0 414.1,71.5 419.7,71.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"421.7,89.0 423.7,94.3 429.3,94.5 424.9,98.0 426.4,103.5 421.7,100.4 417.0,103.5 418.5,98.0 414.1,94.5 419.7,94.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"421.7,113.0 423.7,118.3 429.3,118.5 424.9,122.0 426.4,127.5 421.7,124.4 417.0,127.5 418.5,122.0 414.1,118.5 419.7,118.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<text x=\"458.3\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"458.3\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">13</text>\n<text x=\"458.3\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"458.3,66.0 460.3,71.3 465.9,71.5 461.5,75.0 463.0,80.5 458.3,77.4 453.6,80.5 455.1,75.0 450.7,71.5 456.3,71.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"458.3,89.0 460.3,94.3 465.9,94.5 461.5,98.0 463.0,103.5 458.3,100.4 453.6,103.5 455.1,98.0 450.7,94.5 456.3,94.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"458.3,113.0 460.3,118.3 465.9,118.5 461.5,122.0 463.0,127.5 458.3,124.4 453.6,127.5 455.1,122.0 450.7,118.5 456.3,118.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<text x=\"494.9\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"494.9\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">14</text>\n<text x=\"494.9\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"494.9,66.0 496.9,71.3 502.5,71.5 498.1,75.0 499.6,80.5 494.9,77.4 490.2,80.5 491.7,75.0 487.3,71.5 492.9,71.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"494.9,89.0 496.9,94.3 502.5,94.5 498.1,98.0 499.6,103.5 494.9,100.4 490.2,103.5 491.7,98.0 487.3,94.5 492.9,94.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"494.9,113.0 496.9,118.3 502.5,118.5 498.1,122.0 499.6,127.5 494.9,124.4 490.2,127.5 491.7,122.0 487.3,118.5 492.9,118.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<text x=\"531.5\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">第</text>\n<text x=\"531.5\" y=\"34.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">15</text>\n<text x=\"531.5\" y=\"48.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">列</text>\n<polygon points=\"531.5,66.0 533.5,71.3 539.1,71.5 534.7,75.0 536.2,80.5 531.5,77.4 526.8,80.5 528.3,75.0 523.9,71.5 529.5,71.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<polygon points=\"531.5,89.0 533.5,94.3 539.1,94.5 534.7,98.0 536.2,103.5 531.5,100.4 526.8,103.5 528.3,98.0 523.9,94.5 529.5,94.3\" fill=\"none\" stroke=\"#4f9eff\" stroke-width=\"1.2\"/>\n<polygon points=\"531.5,113.0 533.5,118.3 539.1,118.5 534.7,122.0 536.2,127.5 531.5,124.4 526.8,127.5 528.3,122.0 523.9,118.5 529.5,118.3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"1\"/>\n<text x=\"568.5\" y=\"78.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">…</text>\n<text x=\"568.5\" y=\"101.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">…</text>\n<text x=\"568.5\" y=\"125.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e8ecf5\">…</text>\n</svg>"
+  },
+  {
+    "id": "sr_k5ns4c_2_1",
+    "question": "3の倍数と5の倍数を小さい方から順に並べます。\n200ははじめから数えて何番目の数ですか。",
+    "answer": "93",
+    "meaning": "1から順に15個ずつ（3と5の最小公倍数）段に分けて並べると，どの段にも3か5の倍数が同じ位置に7個ずつある（1段目なら3，5，6，9，10，12，15の7個）。200÷15＝13あまり5なので，200は13段分（195まで）のあとの5個目の数。13段の中に7×13＝91個ある。14段目は196，197，198，199，200で，この中の3か5の倍数は198と200の2個。よって91＋2＝93で，答えは93番目。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "周期算",
+    "src": "HG-13152 2026年度 小5 夏期講習 算数 No.2 講義Ⅱ 数の性質 規則性の利用 問題C 大問2(1)"
+  },
+  {
+    "id": "sr_k5ns4c_2_2",
+    "question": "3の倍数と5の倍数を小さい方から順に並べます。\nはじめから数えて60番目の数を求めなさい。",
+    "answer": "129",
+    "meaning": "1から順に15個ずつ段に分けると，どの段にも3か5の倍数が7個ずつある（1段目は3，5，6，9，10，12，15）。60÷7＝8あまり4なので，8段目（120まで）でちょうど7×8＝56個並び，60番目は9段目の4個目。どの段も同じ位置に並ぶので，1段目の4個目の9に，8段分の15×8＝120をたせばよい。15×8＋9＝129で，答えは129。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "周期算",
+    "src": "HG-13152 2026年度 小5 夏期講習 算数 No.2 講義Ⅱ 数の性質 規則性の利用 問題C 大問2(2)"
+  },
+  {
+    "id": "sr_k5ns4c_2_3",
+    "question": "3の倍数と5の倍数を小さい方から順に並べます。\nはじめから数えて60番目までのすべての数の和を求めなさい。",
+    "answer": "3923",
+    "meaning": "60番目までは，8段目までの56個と，9段目の4個。1段目の7個の和は3＋5＋6＋9＋10＋12＋15＝60。次の段の7個はそれぞれ15ずつ大きいので，段の和は15×7＝105ずつふえる。8段目の和は108＋110＋111＋114＋115＋117＋120＝795。1段目から8段目までの和は，同じ数ずつふえる数の和なので（60＋795）×8÷2＝3420。9段目の4個は123＋125＋126＋129＝503。合わせて3420＋503＝3923で，答えは3923。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "周期算",
+    "src": "HG-13152 2026年度 小5 夏期講習 算数 No.2 講義Ⅱ 数の性質 規則性の利用 問題C 大問2(3)"
+  },
+  {
+    "id": "sr_k5ns4c_3_1",
+    "question": "花火をA町では3分ごとに1発ずつ，B町では5分ごとに1発ずつ打ち上げます。午後7時に同時に打ち上げてから午後9時までの間に，A町とB町の中間地点にいる人が1分間隔で花火の音を聞くことになるのは何回ありますか。",
+    "answer": "16",
+    "meaning": "A町とB町の中間地点にいるので，音がとどくまでの時間はどちらの町からも同じ。だから打ち上げた時刻が1分ちがえば，音も1分ちがいで聞こえる。午後7時を0分として並べると，A町は3，6，9，12，15分…，B町は5，10，15分…で，15分（3と5の最小公倍数）でまた同時になり，そこから同じ並びをくり返す。15分の中で1分ちがいは「5分と6分」「9分と10分」の2回。午後9時までは120分で，120÷15＝8セットなので，2×8＝16で，答えは16回。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "周期算",
+    "src": "HG-13153 2026年度 小5 夏期講習 算数 No.2 講義Ⅱ 数の性質 規則性の利用 問題C 大問3"
+  },
+  {
+    "id": "sr_k5ns4c_4_1",
+    "question": "大みそかに近くの甲寺と乙寺から除夜の鐘が聞こえてきました。甲寺は30秒ごとに，乙寺は40秒ごとに，それぞれ108回ずつ鐘をつくことになっています。\n　夜中のちょうど0時に甲寺と乙寺がともに第1回目の鐘をつきましたが，同時についた鐘は1つに聞こえるものとします。\n両方の寺からあわせて鐘は何回聞こえましたか。",
+    "answer": "189",
+    "meaning": "甲寺は30秒ごと，乙寺は40秒ごとなので，120秒（30と40の最小公倍数）ごとに同時につき，その鐘は1つに聞こえる。だから聞こえる回数は，108＋108から重なった回数を引けばよい。甲寺の方が間かくが短く先につき終わるので，重なりは甲寺の鐘で数える。甲寺の鐘は120÷30＝4回に1回（1回目，5回目，9回目，…）が乙寺と重なるので，108÷4＝27回重なる。よって108＋108－27＝189で，答えは189回。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "周期算",
+    "src": "HG-13154 2026年度 小5 夏期講習 算数 No.2 講義Ⅱ 数の性質 規則性の利用 問題C 大問4(1)"
+  },
+  {
+    "id": "sr_k5ns4c_4_2",
+    "question": "大みそかに近くの甲寺と乙寺から除夜の鐘が聞こえてきました。甲寺は30秒ごとに，乙寺は40秒ごとに，それぞれ108回ずつ鐘をつくことになっています。\n　夜中のちょうど0時に甲寺と乙寺がともに第1回目の鐘をつきましたが，同時についた鐘は1つに聞こえるものとします。\n両方の寺をあわせて100回目に聞こえた鐘は，何時何分何秒につかれたものですか。　［時］",
+    "answer": "0",
+    "meaning": "0時の1回目は両方の寺が同時なので1回に聞こえる。そのあと120秒（2分。30と40の最小公倍数）を1セットとすると，1セットの中で聞こえるのは30秒，40秒，60秒，80秒，90秒，120秒の6回（120秒は同時なので1回）。100回目は，0時の1回目のあとの99回目なので，（100－1）÷6＝16セットあまり3回。16セットで2分×16＝32分たち，そのあとの3回目は30秒，40秒，60秒の60秒のとき。0時＋32分＋60秒＝0時33分0秒。答えの「時」は0。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "周期算",
+    "src": "HG-13154 2026年度 小5 夏期講習 算数 No.2 講義Ⅱ 数の性質 規則性の利用 問題C 大問4(2)"
+  },
+  {
+    "id": "sr_k5ns4c_4_3",
+    "question": "大みそかに近くの甲寺と乙寺から除夜の鐘が聞こえてきました。甲寺は30秒ごとに，乙寺は40秒ごとに，それぞれ108回ずつ鐘をつくことになっています。\n　夜中のちょうど0時に甲寺と乙寺がともに第1回目の鐘をつきましたが，同時についた鐘は1つに聞こえるものとします。\n両方の寺をあわせて100回目に聞こえた鐘は，何時何分何秒につかれたものですか。　［分］",
+    "answer": "33",
+    "meaning": "0時の1回目は両方の寺が同時なので1回に聞こえる。そのあと120秒（2分。30と40の最小公倍数）を1セットとすると，1セットの中で聞こえるのは30秒，40秒，60秒，80秒，90秒，120秒の6回（120秒は同時なので1回）。100回目は，0時の1回目のあとの99回目なので，（100－1）÷6＝16セットあまり3回。16セットで2分×16＝32分たち，そのあとの3回目は30秒，40秒，60秒の60秒のとき。0時＋32分＋60秒＝0時33分0秒。答えの「分」は33。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "周期算",
+    "src": "HG-13154 2026年度 小5 夏期講習 算数 No.2 講義Ⅱ 数の性質 規則性の利用 問題C 大問4(2)"
+  },
+  {
+    "id": "sr_k5ns4c_4_4",
+    "question": "大みそかに近くの甲寺と乙寺から除夜の鐘が聞こえてきました。甲寺は30秒ごとに，乙寺は40秒ごとに，それぞれ108回ずつ鐘をつくことになっています。\n　夜中のちょうど0時に甲寺と乙寺がともに第1回目の鐘をつきましたが，同時についた鐘は1つに聞こえるものとします。\n両方の寺をあわせて100回目に聞こえた鐘は，何時何分何秒につかれたものですか。　［秒］",
+    "answer": "0",
+    "meaning": "0時の1回目は両方の寺が同時なので1回に聞こえる。そのあと120秒（2分。30と40の最小公倍数）を1セットとすると，1セットの中で聞こえるのは30秒，40秒，60秒，80秒，90秒，120秒の6回（120秒は同時なので1回）。100回目は，0時の1回目のあとの99回目なので，（100－1）÷6＝16セットあまり3回。16セットで2分×16＝32分たち，そのあとの3回目は30秒，40秒，60秒の60秒のとき。0時＋32分＋60秒＝0時33分0秒。答えの「秒」は0。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "周期算",
+    "src": "HG-13154 2026年度 小5 夏期講習 算数 No.2 講義Ⅱ 数の性質 規則性の利用 問題C 大問4(2)"
+  },
+  {
+    "id": "sr_k5ns4c_7_1",
+    "question": "28名のクラスで名簿番号1番から8番，9番から16番というように8人ずつ当番を決めています。名簿番号が1番から8番の人がはじめて当番になったのは5月1日木曜日でした。\n　ただし，日曜日以外祝日も当番があります。\n5月1日と同じ人たちが，次に当番になるのは何月何日何曜日ですか。　［月］",
+    "answer": "5",
+    "meaning": "当番は名簿の順に8人ずつ回り，28人で1周する。1〜8番がそろってまた当番になるのは，それまでに当番をした人数が28の倍数で，しかも8の倍数になったとき。28と8の最小公倍数は56なので，56人が当番をしたあとの（56＋8）÷8＝8回目の当番日。日曜日は当番がないので，5月1日木曜日を1回目として数えると，2日金曜日・3日土曜日が2回目・3回目，4日日曜日はとばして，5日月曜日から9日金曜日までが4回目〜8回目。よって8回目は5月9日金曜日。答えの「月」は5。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "周期算",
+    "src": "HG-13157 2026年度 小5 夏期講習 算数 No.2 講義Ⅱ 数の性質 規則性の利用 問題C 大問7(2)"
+  },
+  {
+    "id": "sr_k5ns4c_7_2",
+    "question": "28名のクラスで名簿番号1番から8番，9番から16番というように8人ずつ当番を決めています。名簿番号が1番から8番の人がはじめて当番になったのは5月1日木曜日でした。\n　ただし，日曜日以外祝日も当番があります。\n5月1日と同じ人たちが，次に当番になるのは何月何日何曜日ですか。　［日］",
+    "answer": "9",
+    "meaning": "当番は名簿の順に8人ずつ回り，28人で1周する。1〜8番がそろってまた当番になるのは，それまでに当番をした人数が28の倍数で，しかも8の倍数になったとき。28と8の最小公倍数は56なので，56人が当番をしたあとの（56＋8）÷8＝8回目の当番日。日曜日は当番がないので，5月1日木曜日を1回目として数えると，2日金曜日・3日土曜日が2回目・3回目，4日日曜日はとばして，5日月曜日から9日金曜日までが4回目〜8回目。よって8回目は5月9日金曜日。答えの「日」は9。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "周期算",
+    "src": "HG-13157 2026年度 小5 夏期講習 算数 No.2 講義Ⅱ 数の性質 規則性の利用 問題C 大問7(2)"
+  },
+  {
+    "id": "sr_k5ns4c_7_3",
+    "question": "28名のクラスで名簿番号1番から8番，9番から16番というように8人ずつ当番を決めています。名簿番号が1番から8番の人がはじめて当番になったのは5月1日木曜日でした。\n　ただし，日曜日以外祝日も当番があります。\n5月1日と同じ人たちが，次に当番になるのは何月何日何曜日ですか。　［曜日］",
+    "answer": "金曜日",
+    "choices": [
+      "日曜日",
+      "月曜日",
+      "火曜日",
+      "水曜日",
+      "木曜日",
+      "金曜日",
+      "土曜日"
+    ],
+    "meaning": "当番は名簿の順に8人ずつ回り，28人で1周する。1〜8番がそろってまた当番になるのは，それまでに当番をした人数が28の倍数で，しかも8の倍数になったとき。28と8の最小公倍数は56なので，56人が当番をしたあとの（56＋8）÷8＝8回目の当番日。日曜日は当番がないので，5月1日木曜日を1回目として数えると，2日金曜日・3日土曜日が2回目・3回目，4日日曜日はとばして，5日月曜日から9日金曜日までが4回目〜8回目。よって8回目は5月9日金曜日。答えの曜日は金曜日。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "周期算",
+    "src": "HG-13157 2026年度 小5 夏期講習 算数 No.2 講義Ⅱ 数の性質 規則性の利用 問題C 大問7(2)"
+  },
+  {
+    "id": "sr_k5ns4c_7_4",
+    "question": "28名のクラスで名簿番号1番から8番，9番から16番というように8人ずつ当番を決めています。名簿番号が1番から8番の人がはじめて当番になったのは5月1日木曜日でした。\n　ただし，日曜日以外祝日も当番があります。\n10番の人が3回目に当番になるときは何月何日何曜日ですか。　［月］",
+    "answer": "5",
+    "meaning": "名簿は28人で1周するので，10番の人の3回目は，2周（28×2人）したあとの10人目，つまり最初から数えて28×2＋10＝66人目。1日に8人ずつ当番をするので，66÷8＝8あまり2より，9回目の当番日に入っている。日曜日は当番がないので，5月1日木曜日を1回目として数えると，1日木曜日から3日土曜日までが1回目〜3回目，4日日曜日はとばして，5日月曜日から10日土曜日までが4回目〜9回目。よって9回目は5月10日土曜日。答えの「月」は5。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "周期算",
+    "src": "HG-13157 2026年度 小5 夏期講習 算数 No.2 講義Ⅱ 数の性質 規則性の利用 問題C 大問7(1)"
+  },
+  {
+    "id": "sr_k5ns4c_7_5",
+    "question": "28名のクラスで名簿番号1番から8番，9番から16番というように8人ずつ当番を決めています。名簿番号が1番から8番の人がはじめて当番になったのは5月1日木曜日でした。\n　ただし，日曜日以外祝日も当番があります。\n10番の人が3回目に当番になるときは何月何日何曜日ですか。　［日］",
+    "answer": "10",
+    "meaning": "名簿は28人で1周するので，10番の人の3回目は，2周（28×2人）したあとの10人目，つまり最初から数えて28×2＋10＝66人目。1日に8人ずつ当番をするので，66÷8＝8あまり2より，9回目の当番日に入っている。日曜日は当番がないので，5月1日木曜日を1回目として数えると，1日木曜日から3日土曜日までが1回目〜3回目，4日日曜日はとばして，5日月曜日から10日土曜日までが4回目〜9回目。よって9回目は5月10日土曜日。答えの「日」は10。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "周期算",
+    "src": "HG-13157 2026年度 小5 夏期講習 算数 No.2 講義Ⅱ 数の性質 規則性の利用 問題C 大問7(1)"
+  },
+  {
+    "id": "sr_k5ns4c_7_6",
+    "question": "28名のクラスで名簿番号1番から8番，9番から16番というように8人ずつ当番を決めています。名簿番号が1番から8番の人がはじめて当番になったのは5月1日木曜日でした。\n　ただし，日曜日以外祝日も当番があります。\n10番の人が3回目に当番になるときは何月何日何曜日ですか。　［曜日］",
+    "answer": "土曜日",
+    "choices": [
+      "日曜日",
+      "月曜日",
+      "火曜日",
+      "水曜日",
+      "木曜日",
+      "金曜日",
+      "土曜日"
+    ],
+    "meaning": "名簿は28人で1周するので，10番の人の3回目は，2周（28×2人）したあとの10人目，つまり最初から数えて28×2＋10＝66人目。1日に8人ずつ当番をするので，66÷8＝8あまり2より，9回目の当番日に入っている。日曜日は当番がないので，5月1日木曜日を1回目として数えると，1日木曜日から3日土曜日までが1回目〜3回目，4日日曜日はとばして，5日月曜日から10日土曜日までが4回目〜9回目。よって9回目は5月10日土曜日。答えの曜日は土曜日。",
+    "grade": 5,
+    "difficulty": 4,
+    "unit": "周期算",
+    "src": "HG-13157 2026年度 小5 夏期講習 算数 No.2 講義Ⅱ 数の性質 規則性の利用 問題C 大問7(1)"
   }
 ]
