@@ -77,6 +77,12 @@ def setsumon_text(it):
     u"""原簿の `- 設問:` に入れる原文（共通文＋印刷された小問）。"""
     parts = [it[u"setsumon"][u"common"] or u""]
     parts += [q[u"text"] for q in it[u"setsumon"][u"questions"]]
+    # ★2026-12-10 選択肢が設問文の外（語群）に印刷された大問で、原簿に選択肢の本文が出ていなかった。
+    #   設問文にまだ出ていない選択肢があれば、印刷の記号つきで1行足す
+    ch = it[u"setsumon"].get(u"choices") or []
+    body = u"".join(p for p in parts if p)
+    if ch and any(c[u"text"] not in body for c in ch):
+        parts.append(u"〔選択肢〕" + u"　".join(u"%s．%s" % (c[u"sym"], c[u"text"]) for c in ch))
     return u"\n".join(p for p in parts if p).strip()
 
 
