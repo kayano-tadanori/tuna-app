@@ -179,7 +179,7 @@ NotebookLM に集めた資料（記事7本＋実機プレイ動画7本）と突�
 | `style.css` | `#screen-jadepanic` を全画面に／カードのバナー |
 | `sw.js` | ASSETS に11ファイル（ゲーム10＋橋渡し）＋バナー画像、キャッシュ名を **v581 → v582** |
 | `data/updates.json` | v582 の更新情報を追加 |
-| `Desktop\オトン学園管理ツール\index.html` | **`GAME_IDS` に6件追加**（ここは本体と二重管理。抜けていると子を消しても記録が残る。tetris2 も抜けていたので一緒に足した） |
+| `Desktop\オトン学園\オトン学園管理ツール\index.html` | **`GAME_IDS` に6件追加**（ここは本体と二重管理。抜けていると子を消しても記録が残る。tetris2 も抜けていたので一緒に足した） |
 
 ⚠ **CSSの定義順**：`.subject-card-jp` は `.subject-card-game` より**後**に置くこと。
 前に置くと `background` と `min-height` を上書きされてバナーが出ない（1敗）。

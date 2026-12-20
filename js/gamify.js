@@ -62,7 +62,7 @@ const TITLE_SUBJECTS = ['kokugo', 'sansu', 'rika', 'shakai'];
 //   この日にあった国算理 20,441問をクリアするとちょうど 110%。以降に足した問題も、社会の問題も、
 //   ぜんぶ同じ1問あたりの値で足されていく（分母は動かないので、達成率は下がらない）。
 // ⚠ scripts/sync_question_counts.js が直すのは QUESTION_COUNTS だけ。ここは対象外（触らせない）。
-// ⚠ oton-admin/index.html と Desktop\オトン学園管理ツール\index.html にも同じ表がある。直すなら3か所とも。
+// ⚠ oton-admin/index.html と Desktop\オトン学園\オトン学園管理ツール\index.html にも同じ表がある。直すなら3か所とも。
 const ACH_BASE = {
   kokugo: { kotowaza: 506, kanyoku: 536, yojijukugo: 529, gairaigo: 587, kanji_kaki: 538,
             kanji_yomi: 480, kokugo_keigo: 232, kokugo_goi: 447, kokugo_bushu: 389,

@@ -1,7 +1,7 @@
 // 🧹 管理ツールの OKZ_TIER_ENDS を作り直す。
 //    おかたづけの面（lab/okatazuke/js/levels.js）を足したり むずかしさ（t）を
 //    直したりしたら これを流して、出てきた1行を
-//    Desktop\オトン学園管理ツール\index.html に貼りかえる。
+//    Desktop\オトン学園\オトン学園管理ツール\index.html に貼りかえる。
 //
 //    ★管理ツールは本体とは別のファイル（git の外）なので、二重管理になっている。
 //      [[oton_admin_tool_duplication]]。手で数えないこと。

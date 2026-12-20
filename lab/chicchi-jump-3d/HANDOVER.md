@@ -935,7 +935,7 @@ node scripts/check_sw_assets.js
 **その子の記録がすべて 無言で保存されなくなる**（遊び券で1度やらかしている）。
 
 ### 🏆 管理ツールに チッチジャンプ3D を足した
-`oton-admin/index.html` と **PC版 `Desktop\オトン学園管理ツール\index.html` の両方**（中身をそろえてある）。
+`oton-admin/index.html` と **PC版 `Desktop\オトン学園\オトン学園管理ツール\index.html` の両方**（中身をそろえてある）。
 
 | どこ | 何を足したか |
 |---|---|
